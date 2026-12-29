@@ -34,7 +34,12 @@ wie die anderen Projekte auf GitHub Pages:
   mit Lautsprecher-Icon).
 - **„Was ist hier?"** (grosser Button oben): Findet sofort den naechsten Ort –
   egal wie weit weg – zeigt den Text und liest ihn direkt vor. Ein Tipp genuegt,
-  ideal am Steuer.
+  ideal am Steuer. Ist der naechste KML-Punkt weiter als 10 km entfernt, startet
+  stattdessen eine **Live-Recherche**: Der Standort wird ueber OpenStreetMap
+  (Nominatim) aufgeloest und die Einleitung des passenden Wikipedia-Artikels
+  geholt und vorgelesen (Quelle wird als „Live-Info" gekennzeichnet, benoetigt
+  Internet). Ergebnisse werden lokal gecacht. Klappt die Recherche nicht, wird
+  der naechste gespeicherte KML-Ort als Alternative genannt.
 - Suche und Kategoriefilter (Sehenswuerdigkeiten, Brennereien, Natur, Essen & Trinken,
   Hotels, Praktisches) stehen zur Verfuegung.
 - **Auto-Vorlesen** (oben, abschaltbar, Radius 100/250/500 m): Beim Annäheren an einen

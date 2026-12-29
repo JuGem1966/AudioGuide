@@ -16,6 +16,7 @@ const CATEGORY_LABELS = {
   food: "Essen & Trinken",
   hotel: "Hotel",
   practical: "Praktisch",
+  live: "Live-Info",
 };
 
 const state = {
@@ -342,6 +343,7 @@ const CAT_COLORS = {
   food: "#e08585",
   hotel: "#7fa8c9",
   practical: "#b8c4bb",
+  live: "#9a7fd4",
 };
 
 let map = null;
@@ -398,6 +400,7 @@ function initMap() {
 
 function buildLegend() {
   els.mapLegend.innerHTML = Object.keys(CATEGORY_LABELS)
+    .filter((c) => c !== "live")
     .map(
       (c) =>
         '<div class="legend-item"><span class="legend-dot" style="background:' +
@@ -494,8 +497,158 @@ function handleHereRequest() {
   stopSpeaking();
   stopCountdown();
   const nearest = sortedByDistance()[0];
-  if (!nearest) return;
-  openDetail(nearest);
+  if (nearest && nearest.dist !== null && nearest.dist <= 10) {
+    openDetail(nearest);
+    speakCurrent();
+    return;
+  }
+  // Weiter als 10 km vom naechsten KML-Punkt: Live-Recherche zum Standort.
+  liveHereInfo(nearest || null);
+}
+
+// ---------- Live-Info fuer beliebige Standorte (OSM + Wikipedia, nur online) ----------
+const LS_LIVE = "audioguide_live_cache";
+
+function getLiveCache() {
+  try {
+    return JSON.parse(localStorage.getItem(LS_LIVE) || "{}");
+  } catch (e) {
+    return {};
+  }
+}
+
+function saveLiveCache(key, value) {
+  const map = getLiveCache();
+  map[key] = value;
+  for (const k of Object.keys(map)) {
+    if (Date.now() - (map[k].ts || 0) > 7 * DAY_MS) delete map[k];
+  }
+  localStorage.setItem(LS_LIVE, JSON.stringify(map));
+}
+
+async function fetchHereInfo(lat, lon) {
+  // 1) Standort aufloesen (Ortsname, Land) ueber OpenStreetMap Nominatim.
+  const revUrl =
+    "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=" +
+    lat + "&lon=" + lon + "&zoom=13&accept-language=de";
+  const rev = await fetch(revUrl).then((r) => r.json());
+  const addr = rev.address || {};
+  const place =
+    addr.city || addr.town || addr.village || addr.municipality ||
+    addr.county || rev.name;
+  if (!place) return null;
+  const country = addr.country || "";
+
+  // 2) Exakte Artikel zum Ortsnamen probieren (mit Abkuerzungs-Varianten
+  //    wie „Sankt" -> „St."), sonst Volltextsuche.
+  const candidates = [place];
+  const abbr = place.replace(/\bSankt\s+/i, "St. ");
+  if (abbr !== place) candidates.push(abbr);
+  for (const cand of candidates) {
+    for (const wiki of ["de.wikipedia.org", "en.wikipedia.org"]) {
+      try {
+        const sum = await fetch(
+          "https://" + wiki + "/api/rest_v1/page/summary/" +
+          encodeURIComponent(cand)
+        ).then((r) => (r.ok ? r.json() : null));
+        if (sum && sum.extract && sum.type !== "disambiguation") {
+          return {
+            name: sum.title || cand,
+            text:
+              "Du befindest dich in der Naehe von " + (sum.title || cand) +
+              (country ? " (" + country + ")" : "") +
+              ". " + sum.extract,
+          };
+        }
+      } catch (e) { /* weiter mit naechstem Kandidaten */ }
+    }
+  }
+
+  const srchUrl =
+    "https://de.wikipedia.org/w/api.php?action=query&list=search&srlimit=3" +
+    "&format=json&origin=*&srsearch=" +
+    encodeURIComponent(place + " " + country);
+  const srch = await fetch(srchUrl).then((r) => r.json());
+  let hits = (srch.query && srch.query.search) || [];
+  // Treffer mit exakt passendem Titel bevorzugen.
+  hits = hits.slice().sort((a, b) => {
+    const aExact = candidates.some((c) => a.title.toLowerCase() === c.toLowerCase()) ? 0 : 1;
+    const bExact = candidates.some((c) => b.title.toLowerCase() === c.toLowerCase()) ? 0 : 1;
+    return aExact - bExact;
+  });
+  for (const hit of hits) {
+    const title = hit.title;
+    for (const wiki of ["de.wikipedia.org", "en.wikipedia.org"]) {
+      try {
+        const sum = await fetch(
+          "https://" + wiki + "/api/rest_v1/page/summary/" +
+          encodeURIComponent(title)
+        ).then((r) => (r.ok ? r.json() : null));
+        if (sum && sum.extract && sum.type !== "disambiguation") {
+          return {
+            name: title,
+            text:
+              "Du befindest dich in der Naehe von " + title +
+              (country ? " (" + country + ")" : "") +
+              ". " + sum.extract,
+          };
+        }
+      } catch (e) { /* naechster Versuch */ }
+    }
+  }
+  return null;
+}
+
+async function liveHereInfo(nearest) {
+  const lat = state.position.lat;
+  const lon = state.position.lon;
+  const liveId = "live-" + lat.toFixed(3) + "-" + lon.toFixed(3);
+  const pseudo = {
+    id: liveId,
+    name: "Umgebungssuche …",
+    category: "live",
+    note: "",
+    dist: null,
+  };
+  state.texts[liveId] = "Informationen zum aktuellen Standort werden gesucht …";
+  openDetail(pseudo);
+
+  let result = getLiveCache()[liveId];
+  if (!result || !result.data) {
+    try {
+      const data = await fetchHereInfo(lat, lon);
+      if (data) {
+        result = { ts: Date.now(), data };
+        saveLiveCache(liveId, result);
+      }
+    } catch (e) {
+      result = null;
+    }
+  }
+
+  // Dialog nur aktualisieren, wenn er noch auf diesen Ort zeigt.
+  if (els.detailTitle.dataset.id !== liveId) return;
+
+  if (!result || !result.data) {
+    let msg =
+      "Für diesen Standort konnte kein eigener Text gefunden werden. " +
+      "Dafür wird eine Internetverbindung benötigt.";
+    if (nearest) {
+      msg +=
+        " Der nächste gespeicherte Ort ist " + nearest.name +
+        ", " + formatDist(nearest.dist) + " entfernt.";
+    }
+    els.detailTitle.textContent = "Kein Text gefunden";
+    els.detailText.textContent = msg;
+    state.texts[liveId] = msg;
+    return;
+  }
+
+  els.detailTitle.textContent = result.data.name;
+  els.detailDistance.textContent = "Live-Recherche – Standort ca. " +
+    lat.toFixed(3) + ", " + lon.toFixed(3);
+  state.texts[liveId] = result.data.text;
+  els.detailText.textContent = result.data.text;
   speakCurrent();
 }
 
