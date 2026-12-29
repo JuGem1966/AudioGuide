@@ -396,7 +396,20 @@ function initMap() {
     mapFollow = false;
     els.btnRecenter.classList.remove("hidden");
   });
+
+  // Rechtsklick / langes Druecken: Live-Info zu genau dieser Stelle.
+  map.on("contextmenu", (e) => {
+    if (pickMarker) map.removeLayer(pickMarker);
+    pickMarker = L.marker(e.latlng).addTo(map);
+    mapFollow = false;
+    els.btnRecenter.classList.remove("hidden");
+    stopSpeaking();
+    stopCountdown();
+    liveInfoAt(e.latlng.lat, e.latlng.lng, null, "Gewählter Kartenpunkt");
+  });
 }
+
+let pickMarker = null;
 
 function buildLegend() {
   els.mapLegend.innerHTML = Object.keys(CATEGORY_LABELS)
@@ -503,7 +516,7 @@ function handleHereRequest() {
     return;
   }
   // Weiter als 10 km vom naechsten KML-Punkt: Live-Recherche zum Standort.
-  liveHereInfo(nearest || null);
+  liveInfoAt(state.position.lat, state.position.lon, nearest || null, "Live-Recherche – Standort");
 }
 
 // ---------- Live-Info fuer beliebige Standorte (OSM + Wikipedia, nur online) ----------
@@ -599,9 +612,7 @@ async function fetchHereInfo(lat, lon) {
   return null;
 }
 
-async function liveHereInfo(nearest) {
-  const lat = state.position.lat;
-  const lon = state.position.lon;
+async function liveInfoAt(lat, lon, nearest, sourceLabel) {
   const liveId = "live-" + lat.toFixed(3) + "-" + lon.toFixed(3);
   const pseudo = {
     id: liveId,
@@ -610,7 +621,7 @@ async function liveHereInfo(nearest) {
     note: "",
     dist: null,
   };
-  state.texts[liveId] = "Informationen zum aktuellen Standort werden gesucht …";
+  state.texts[liveId] = "Informationen zum gewählten Punkt werden gesucht …";
   openDetail(pseudo);
 
   let result = getLiveCache()[liveId];
@@ -631,7 +642,7 @@ async function liveHereInfo(nearest) {
 
   if (!result || !result.data) {
     let msg =
-      "Für diesen Standort konnte kein eigener Text gefunden werden. " +
+      "Für diesen Punkt konnte kein eigener Text gefunden werden. " +
       "Dafür wird eine Internetverbindung benötigt.";
     if (nearest) {
       msg +=
@@ -645,7 +656,7 @@ async function liveHereInfo(nearest) {
   }
 
   els.detailTitle.textContent = result.data.name;
-  els.detailDistance.textContent = "Live-Recherche – Standort ca. " +
+  els.detailDistance.textContent = sourceLabel + " ca. " +
     lat.toFixed(3) + ", " + lon.toFixed(3);
   state.texts[liveId] = result.data.text;
   els.detailText.textContent = result.data.text;

@@ -160,6 +160,21 @@ h1 { font-size: 1.4rem; letter-spacing: 0.02em; }
   text-align: center;
 }
 
+.map-hint {
+  position: absolute;
+  top: calc(0.6rem + env(safe-area-inset-top));
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+  background: rgba(13, 42, 27, 0.85);
+  border: 1px solid #2c5c44;
+  border-radius: 999px;
+  padding: 0.3rem 0.9rem;
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  white-space: nowrap;
+}
+
 .leaflet-tooltip.point-tooltip {
   background: var(--bg-card);
   color: var(--text);

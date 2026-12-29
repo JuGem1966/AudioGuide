@@ -54,8 +54,10 @@ wie die anderen Projekte auf GitHub Pages:
   nach Kategorie (Legende unten links), eigener Standort als blauer Punkt mit
   Genauigkeitskreis. Punkt antippen → Text anzeigen/vorlesen. Die Karte folgt
   dem Standort automatisch; nach dem Verschieben der Karte erscheint der
-  Zentrier-Button (unten rechts). Ohne Internet bleibt die Karte dunkel – Liste
-  und Vorlesen funktionieren aber weiter offline.
+  Zentrier-Button (unten rechts). **Lange auf einen beliebigen Kartenausschnitt
+  tippen (Handy) bzw. Rechtsklick (Desktop)** setzt einen Pin und startet die
+  Live-Recherche (OSM + Wikipedia) zu genau dieser Stelle. Ohne Internet bleibt
+  die Karte dunkel – Liste und Vorlesen funktionieren aber weiter offline.
 - Auf dem Homescreen speichern ("Zum Home-Bildschirm hinzufuegen") → eigene App,
   startet danach auch offline.
 
