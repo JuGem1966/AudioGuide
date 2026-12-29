@@ -1,0 +1,95 @@
+{
+ "kind": "long",
+ "places": [
+  {
+   "id": "leakey-s-bookshop",
+   "name": "Leakey's Bookshop",
+   "lat": 57.480912,
+   "lon": -4.229329,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "camusdarach-beach",
+   "name": "Camusdarach Beach",
+   "lat": 56.958049,
+   "lon": -5.84883,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "girvan",
+   "name": "Girvan",
+   "lat": 55.241315,
+   "lon": -4.855358,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "tay-forest-park",
+   "name": "Tay Forest Park",
+   "lat": 56.605139,
+   "lon": -3.977778,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "cairngorm-mountains",
+   "name": "Cairngorm Mountains",
+   "lat": 57.070174,
+   "lon": -3.60919,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "glen-moray-distillery-ltd",
+   "name": "Glen Moray Distillery Ltd",
+   "lat": 57.645102,
+   "lon": -3.343172,
+   "category": "distillery",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "neist-point-lighthouse",
+   "name": "Neist Point Lighthouse",
+   "lat": 57.423388,
+   "lon": -6.788237,
+   "category": "sight",
+   "textType": "long",
+   "note": "Tierbeobachtung (Wale, Delphine)"
+  },
+  {
+   "id": "torabhaig-distillery",
+   "name": "Torabhaig Distillery",
+   "lat": 57.113492,
+   "lon": -5.848764,
+   "category": "distillery",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "lochinver",
+   "name": "Lochinver",
+   "lat": 58.152391,
+   "lon": -5.240577,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "skye-turntable-ferry-kylerhea",
+   "name": "Skye Turntable Ferry | Kylerhea",
+   "lat": 57.227712,
+   "lon": -5.659853,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  }
+ ]
+}

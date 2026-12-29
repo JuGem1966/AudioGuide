@@ -1,0 +1,95 @@
+{
+ "kind": "long",
+ "places": [
+  {
+   "id": "corrimoney-church",
+   "name": "Corrimoney church",
+   "lat": 57.333356,
+   "lon": -4.673482,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "the-scotch-whisky-experience",
+   "name": "The Scotch Whisky Experience",
+   "lat": 55.948743,
+   "lon": -3.195875,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "pulteney",
+   "name": "Pulteney",
+   "lat": 58.434436,
+   "lon": -3.084699,
+   "category": "distillery",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "glenmorangie",
+   "name": "Glenmorangie",
+   "lat": 57.826682,
+   "lon": -4.078877,
+   "category": "distillery",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "wdc-scottish-dolphin-centre",
+   "name": "WDC Scottish Dolphin Centre",
+   "lat": 57.673489,
+   "lon": -3.09305,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "ardmair-beach",
+   "name": "Ardmair Beach",
+   "lat": 57.932817,
+   "lon": -5.194988,
+   "category": "nature",
+   "textType": "long",
+   "note": "strand"
+  },
+  {
+   "id": "suidhe-viewpoint",
+   "name": "Suidhe Viewpoint",
+   "lat": 57.159455,
+   "lon": -4.565,
+   "category": "nature",
+   "textType": "long",
+   "note": "Nordlichter können hier sichtbar sein"
+  },
+  {
+   "id": "the-victorian-market",
+   "name": "The Victorian Market",
+   "lat": 57.479095,
+   "lon": -4.225632,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "cramond-island",
+   "name": "Cramond Island",
+   "lat": 55.992815,
+   "lon": -3.289735,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "dolphin-view-point",
+   "name": "Dolphin View Point",
+   "lat": 57.574137,
+   "lon": -4.091792,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  }
+ ]
+}

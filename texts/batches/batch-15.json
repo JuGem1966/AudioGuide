@@ -1,0 +1,158 @@
+{
+ "kind": "short",
+ "places": [
+  {
+   "id": "gentlemens-country-clothing-hall",
+   "name": "Gentlemens Country Clothing Hall",
+   "lat": 56.770583,
+   "lon": -3.930536,
+   "category": "practical",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "tesco-extra",
+   "name": "Tesco Extra",
+   "lat": 56.407909,
+   "lon": -3.478582,
+   "category": "practical",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "lean-to-coffee-skye-cafe",
+   "name": "Lean To Coffee - Skye Cafe",
+   "lat": 57.246381,
+   "lon": -5.83034,
+   "category": "food",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "fiddlers-highland-restaurant",
+   "name": "Fiddlers Highland Restaurant",
+   "lat": 57.335588,
+   "lon": -4.47967,
+   "category": "food",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "the-lovat-hotel-restaurant",
+   "name": "The Lovat Hotel & Restaurant",
+   "lat": 57.143793,
+   "lon": -4.682343,
+   "category": "hotel",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "gellions-bar",
+   "name": "Gellions Bar",
+   "lat": 57.477473,
+   "lon": -4.225978,
+   "category": "food",
+   "textType": "short",
+   "note": "Live Musik"
+  },
+  {
+   "id": "behind-the-radar",
+   "name": "Behind the Radar",
+   "lat": 57.481168,
+   "lon": -4.198882,
+   "category": "food",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "parkplatz-plodda-falls",
+   "name": "Parkplatz Plodda Falls",
+   "lat": 57.272469,
+   "lon": -4.85455,
+   "category": "practical",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "east-beach-car-park",
+   "name": "East Beach Car Park",
+   "lat": 57.711452,
+   "lon": -3.433615,
+   "category": "practical",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "raigmore-hospital-emergency-department",
+   "name": "Raigmore Hospital Emergency Department",
+   "lat": 57.474796,
+   "lon": -4.19357,
+   "category": "practical",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "the-old-mill-inn",
+   "name": "The Old Mill Inn",
+   "lat": 56.703788,
+   "lon": -3.734299,
+   "category": "food",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "the-lock-inn",
+   "name": "The Lock Inn",
+   "lat": 57.144588,
+   "lon": -4.681953,
+   "category": "food",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "the-boatshed",
+   "name": "The Boatshed",
+   "lat": 56.152618,
+   "lon": -4.907003,
+   "category": "food",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "belford-hospital",
+   "name": "Belford Hospital",
+   "lat": 56.81925,
+   "lon": -5.105322,
+   "category": "practical",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "scottish-antiques-arts-centre",
+   "name": "Scottish Antiques & Arts Centre",
+   "lat": 56.201443,
+   "lon": -4.071251,
+   "category": "practical",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "the-dundonnell-hotel",
+   "name": "The Dundonnell Hotel",
+   "lat": 57.839449,
+   "lon": -5.212043,
+   "category": "hotel",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "hootananny",
+   "name": "Hootananny",
+   "lat": 57.479061,
+   "lon": -4.227299,
+   "category": "food",
+   "textType": "short",
+   "note": "Live Musik"
+  }
+ ]
+}

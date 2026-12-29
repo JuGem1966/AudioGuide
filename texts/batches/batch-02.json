@@ -1,0 +1,95 @@
+{
+ "kind": "long",
+ "places": [
+  {
+   "id": "turus-mara-staffa-and-treshnish-isles-cruise-tours",
+   "name": "Turus Mara - Staffa and Treshnish Isles Cruise-tours",
+   "lat": 56.481708,
+   "lon": -6.149681,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "gairloch-beach-gaineamh-mhòr",
+   "name": "Gairloch Beach (Gaineamh Mhòr)",
+   "lat": 57.716421,
+   "lon": -5.68742,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "deer-museum",
+   "name": "Deer Museum",
+   "lat": 57.541118,
+   "lon": -5.510331,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "loch-torridon-viewpoint",
+   "name": "Loch Torridon Viewpoint",
+   "lat": 57.527457,
+   "lon": -5.564742,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "shieldaig-pier",
+   "name": "Shieldaig Pier",
+   "lat": 57.520099,
+   "lon": -5.650388,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "black-water-falls",
+   "name": "Black Water Falls",
+   "lat": 57.637081,
+   "lon": -4.677787,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "loch-glascarnoch-viewpoint",
+   "name": "Loch Glascarnoch Viewpoint",
+   "lat": 57.700481,
+   "lon": -4.811023,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "loch-droma-viewpoint",
+   "name": "Loch Droma Viewpoint",
+   "lat": 57.727629,
+   "lon": -4.90711,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "scenic-view-point",
+   "name": "Scenic View Point",
+   "lat": 57.778675,
+   "lon": -5.156201,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "an-teallach-viewpoint",
+   "name": "An Teallach viewpoint",
+   "lat": 57.760129,
+   "lon": -5.123082,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "kind": "long",
+ "places": [
+  {
+   "id": "gruinard-bay-view-point",
+   "name": "Gruinard Bay View Point",
+   "lat": 57.852829,
+   "lon": -5.47189,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "inverewe-garden",
+   "name": "Inverewe Garden",
+   "lat": 57.775744,
+   "lon": -5.602546,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "big-sand-beach",
+   "name": "Big Sand Beach",
+   "lat": 57.739645,
+   "lon": -5.77454,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "opinan-beach",
+   "name": "Opinan Beach",
+   "lat": 57.686966,
+   "lon": -5.783333,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "bealach-na-gaoithe-viewpoint",
+   "name": "Bealach na Gaoithe Viewpoint",
+   "lat": 57.56616,
+   "lon": -5.634707,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "sgurr-na-stri",
+   "name": "Sgurr na Stri",
+   "lat": 57.196151,
+   "lon": -6.140693,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "brodie-castle",
+   "name": "Brodie Castle",
+   "lat": 57.59845,
+   "lon": -3.708956,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "gearrannan-blackhouse-village",
+   "name": "Gearrannan Blackhouse Village",
+   "lat": 58.296336,
+   "lon": -6.791732,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "springbank",
+   "name": "Springbank",
+   "lat": 55.42553,
+   "lon": -5.609285,
+   "category": "distillery",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "st-conan-s-kirk",
+   "name": "St Conan’s Kirk",
+   "lat": 56.395274,
+   "lon": -5.054124,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  }
+ ]
+}

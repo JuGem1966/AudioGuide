@@ -1,0 +1,60 @@
+# AudioGuide Schottland
+
+Standortbasierter Audio-Reisefuehrer als statische Web-App (PWA). Erkennt per GPS,
+welcher der 178 gespeicherten Orte der KML-Datei in der Naehe ist, und liest auf
+Knopfdruck einen deutschsprachigen Text zum Ort vor. Laeuft komplett offline –
+alle Texte sind lokal in der App gespeichert, die Sprachausgabe nutzt die
+Stimmen des Geraets (Web Speech API).
+
+## Starten / Deployen
+
+Die App ist reines statisches HTML/CSS/JS ohne Build-Schritt. Gehostet wird sie
+wie die anderen Projekte auf GitHub Pages:
+
+1. Neues Repository z. B. `AudioGuide` auf github.com/jugem1966 anlegen.
+2. Folgende Dateien/Ordner ins Repository-Root kopieren:
+   - `index.html`
+   - `manifest.json`
+   - `sw.js`
+   - `css/`
+   - `js/`
+   - `data/` (points.json, texts.json)
+   - `icons/`
+3. In den Repository-Einstellungen **Settings → Pages → Source: Deploy from a branch**
+   (Branch `main`, Ordner `/root`) aktivieren.
+4. Die App ist danach erreichbar unter
+   `https://jugem1966.github.io/AudioGuide/`
+
+## Nutzung
+
+- Beim ersten Aufruf Standortfreigabe erteilen.
+- **In deiner Naehe** zeigt die fuenf naechsten Orte mit Entfernung.
+- Ort antippen → Detailansicht mit Text → **Vorlesen**.
+- Suche und Kategoriefilter (Sehenswuerdigkeiten, Brennereien, Natur, Essen & Trinken,
+  Hotels, Praktisches) stehen zur Verfuegung.
+- Auf dem Homescreen speichern ("Zum Home-Bildschirm hinzufuegen") → eigene App,
+  startet danach auch offline.
+
+## URL-Parameter (Test/Deeplink)
+
+- `?demo-lat=57.14&demo-lon=-4.68` – festen Demo-Standort setzen (kein GPS noetig).
+- `?open=<id>` – Detailansicht eines Ortes direkt oeffnen (z. B. `?open=the-kelpies`).
+- Beides kombinierbar.
+
+## Datenpflege
+
+- `data/points.json` – 178 Orte (Name, Koordinaten, Kategorie, persoenliche Notiz),
+  erzeugt aus der KML-Datei mit `parse_kml.py`.
+- `data/texts.json` – Vorlese-Texte pro Ort (109 ausfuehrliche, 69 kurze),
+  erzeugt mit `merge_texts.py` aus `texts/results/batch-*.json`.
+- Kategorien: `sight`, `distillery`, `nature` (lange Texte) / `food`, `hotel`,
+  `practical` (kurze Texte).
+
+Aenderungen an points.json/texts.json erfordern ein erneutes Mergen und Deployen;
+Besucher bekommen Updates automatisch (Service Worker, Network-first).
+
+## Technik
+
+- Keine Abhaengigkeiten, kein Build, kein Server, kein Tracking.
+- Geolocation API (watchPosition), Haversine-Distanz, Web Speech API (deutsche Stimme),
+  Service Worker (Network-first mit Cache-Fallback, voll offline nutzbar).

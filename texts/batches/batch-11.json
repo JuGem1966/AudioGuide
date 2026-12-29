@@ -1,0 +1,86 @@
+{
+ "kind": "long",
+ "places": [
+  {
+   "id": "landmark-forest-adventure-park",
+   "name": "Landmark Forest Adventure Park",
+   "lat": 57.277705,
+   "lon": -3.813101,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "rothiemurchus",
+   "name": "Rothiemurchus",
+   "lat": 57.17648,
+   "lon": -3.818574,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "caol-ila",
+   "name": "Caol Ila",
+   "lat": 55.853134,
+   "lon": -6.110857,
+   "category": "distillery",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "salmon-ladder-at-pitlochry-dam",
+   "name": "Salmon Ladder at Pitlochry Dam",
+   "lat": 56.698875,
+   "lon": -3.74047,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "rubha-hunish",
+   "name": "Rubha Hunish",
+   "lat": 57.707264,
+   "lon": -6.355158,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "saint-mary-saint-finnan-church",
+   "name": "Saint Mary & Saint Finnan Church",
+   "lat": 56.871296,
+   "lon": -5.441623,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "balmoral-castle",
+   "name": "Balmoral Castle",
+   "lat": 57.040696,
+   "lon": -3.230119,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "otter-hide",
+   "name": "Otter Hide",
+   "lat": 57.579982,
+   "lon": -3.639277,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "brennerei-lagavulin",
+   "name": "Brennerei Lagavulin",
+   "lat": 55.635525,
+   "lon": -6.126048,
+   "category": "distillery",
+   "textType": "long",
+   "note": ""
+  }
+ ]
+}

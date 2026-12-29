@@ -1,0 +1,158 @@
+{
+ "kind": "short",
+ "places": [
+  {
+   "id": "aberfeldy-watermill-bookshop-cafe",
+   "name": "Aberfeldy Watermill Bookshop & Cafe",
+   "lat": 56.619424,
+   "lon": -3.867275,
+   "category": "food",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "royal-marine-hotel-brora",
+   "name": "Royal Marine Hotel, Brora",
+   "lat": 58.012137,
+   "lon": -3.848163,
+   "category": "hotel",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "parking-lot",
+   "name": "Parking lot",
+   "lat": 57.120091,
+   "lon": -2.195409,
+   "category": "practical",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "capilla-tapas-restaurant",
+   "name": "Capilla Tapas Restaurant",
+   "lat": 58.612144,
+   "lon": -3.549291,
+   "category": "food",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "oban-seafood-hut-green-shack",
+   "name": "Oban Seafood Hut.. (Green Shack)",
+   "lat": 56.412512,
+   "lon": -5.475289,
+   "category": "food",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "isle-of-mull-cheese-and-spirit",
+   "name": "Isle of Mull Cheese and Spirit",
+   "lat": 56.619775,
+   "lon": -6.08827,
+   "category": "food",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "the-highland-woodturner-gift-shop",
+   "name": "The Highland Woodturner Gift Shop",
+   "lat": 57.84038,
+   "lon": -5.582514,
+   "category": "practical",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "the-badachro-inn",
+   "name": "The Badachro Inn",
+   "lat": 57.696936,
+   "lon": -5.724881,
+   "category": "food",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "kishorn-seafood-bar",
+   "name": "Kishorn Seafood Bar",
+   "lat": 57.399002,
+   "lon": -5.600734,
+   "category": "food",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "sorcha-bakery",
+   "name": "Sorcha Bakery",
+   "lat": 56.417311,
+   "lon": -5.473407,
+   "category": "food",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "gorse-cafe-at-comrie-croft",
+   "name": "Gorse Cafe at Comrie Croft",
+   "lat": 56.384689,
+   "lon": -3.940604,
+   "category": "food",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "crail-harbour-gallery-tearoom",
+   "name": "Crail Harbour Gallery & Tearoom",
+   "lat": 56.257965,
+   "lon": -2.627091,
+   "category": "food",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "lannan-bakery",
+   "name": "Lannan Bakery",
+   "lat": 55.959801,
+   "lon": -3.206687,
+   "category": "food",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "ee-usk",
+   "name": "EE-USK",
+   "lat": 56.414815,
+   "lon": -5.474756,
+   "category": "food",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "oban-chocolate-company",
+   "name": "Oban Chocolate Company",
+   "lat": 56.416536,
+   "lon": -5.473927,
+   "category": "food",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "armadale-ferry-terminal",
+   "name": "Armadale Ferry Terminal",
+   "lat": 57.064507,
+   "lon": -5.895151,
+   "category": "practical",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "dowans-hotel-restaurant",
+   "name": "Dowans Hotel & Restaurant",
+   "lat": 57.466447,
+   "lon": -3.232368,
+   "category": "hotel",
+   "textType": "short",
+   "note": ""
+  }
+ ]
+}

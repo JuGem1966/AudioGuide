@@ -1,0 +1,95 @@
+{
+ "kind": "long",
+ "places": [
+  {
+   "id": "mortlach",
+   "name": "Mortlach",
+   "lat": 57.442591,
+   "lon": -3.122724,
+   "category": "distillery",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "glenfiddich-distillery",
+   "name": "Glenfiddich Distillery",
+   "lat": 57.455112,
+   "lon": -3.128743,
+   "category": "distillery",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "falkirk-wheel",
+   "name": "Falkirk Wheel",
+   "lat": 56.000356,
+   "lon": -3.841725,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "newburgh-seal-beach",
+   "name": "Newburgh seal beach",
+   "lat": 57.318827,
+   "lon": -1.976992,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "duntulm-castle",
+   "name": "Duntulm Castle",
+   "lat": 57.684268,
+   "lon": -6.346992,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "salmon-landings",
+   "name": "Salmon Landings",
+   "lat": 58.581628,
+   "lon": -4.014099,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "dalwhinnie",
+   "name": "Dalwhinnie",
+   "lat": 56.935153,
+   "lon": -4.246233,
+   "category": "distillery",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "barra-airport",
+   "name": "Barra Airport",
+   "lat": 57.025009,
+   "lon": -7.447525,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "benrinnes",
+   "name": "Benrinnes",
+   "lat": 57.443594,
+   "lon": -3.240265,
+   "category": "distillery",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "balnakeil-beach",
+   "name": "Balnakeil Beach",
+   "lat": 58.575856,
+   "lon": -4.766911,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  }
+ ]
+}

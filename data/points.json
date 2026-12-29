@@ -1,0 +1,1604 @@
+[
+ {
+  "id": "dunvegan-castle",
+  "name": "Dunvegan Castle",
+  "lat": 57.448425,
+  "lon": -6.590076,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "aberfeldy-watermill-bookshop-cafe",
+  "name": "Aberfeldy Watermill Bookshop & Cafe",
+  "lat": 56.619424,
+  "lon": -3.867275,
+  "category": "food",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "falls-of-clyde-viewpoint",
+  "name": "Falls of Clyde Viewpoint",
+  "lat": 55.661695,
+  "lon": -3.780383,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "inveraray-castle",
+  "name": "Inveraray Castle",
+  "lat": 56.237459,
+  "lon": -5.073508,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "tobermory",
+  "name": "Tobermory",
+  "lat": 56.622818,
+  "lon": -6.068154,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "west-highland-museum",
+  "name": "West Highland Museum",
+  "lat": 56.81763,
+  "lon": -5.111046,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "falls-of-foyers",
+  "name": "Falls of Foyers",
+  "lat": 57.248859,
+  "lon": -4.491402,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "royal-marine-hotel-brora",
+  "name": "Royal Marine Hotel, Brora",
+  "lat": 58.012137,
+  "lon": -3.848163,
+  "category": "hotel",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "eilean-na-mòine",
+  "name": "Eilean na Mòine",
+  "lat": 57.528497,
+  "lon": -7.346351,
+  "category": "sight",
+  "textType": "long",
+  "note": "Dumbledores grab"
+ },
+ {
+  "id": "great-glen-distillery-scotlands-smallest-craft-distillery",
+  "name": "Great Glen Distillery - Scotlands Smallest Craft Distillery",
+  "lat": 57.337495,
+  "lon": -4.478473,
+  "category": "distillery",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "glen-ord",
+  "name": "Glen Ord",
+  "lat": 57.52259,
+  "lon": -4.474047,
+  "category": "distillery",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "the-kelpies",
+  "name": "The Kelpies",
+  "lat": 56.019136,
+  "lon": -3.755499,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "parking-lot",
+  "name": "Parking lot",
+  "lat": 57.120091,
+  "lon": -2.195409,
+  "category": "practical",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "capilla-tapas-restaurant",
+  "name": "Capilla Tapas Restaurant",
+  "lat": 58.612144,
+  "lon": -3.549291,
+  "category": "food",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "oban-seafood-hut-green-shack",
+  "name": "Oban Seafood Hut.. (Green Shack)",
+  "lat": 56.412512,
+  "lon": -5.475289,
+  "category": "food",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "turus-mara-staffa-and-treshnish-isles-cruise-tours",
+  "name": "Turus Mara - Staffa and Treshnish Isles Cruise-tours",
+  "lat": 56.481708,
+  "lon": -6.149681,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "isle-of-mull-cheese-and-spirit",
+  "name": "Isle of Mull Cheese and Spirit",
+  "lat": 56.619775,
+  "lon": -6.08827,
+  "category": "food",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "the-highland-woodturner-gift-shop",
+  "name": "The Highland Woodturner Gift Shop",
+  "lat": 57.84038,
+  "lon": -5.582514,
+  "category": "practical",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "the-badachro-inn",
+  "name": "The Badachro Inn",
+  "lat": 57.696936,
+  "lon": -5.724881,
+  "category": "food",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "gairloch-beach-gaineamh-mhòr",
+  "name": "Gairloch Beach (Gaineamh Mhòr)",
+  "lat": 57.716421,
+  "lon": -5.68742,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "deer-museum",
+  "name": "Deer Museum",
+  "lat": 57.541118,
+  "lon": -5.510331,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "loch-torridon-viewpoint",
+  "name": "Loch Torridon Viewpoint",
+  "lat": 57.527457,
+  "lon": -5.564742,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "shieldaig-pier",
+  "name": "Shieldaig Pier",
+  "lat": 57.520099,
+  "lon": -5.650388,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "kishorn-seafood-bar",
+  "name": "Kishorn Seafood Bar",
+  "lat": 57.399002,
+  "lon": -5.600734,
+  "category": "food",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "black-water-falls",
+  "name": "Black Water Falls",
+  "lat": 57.637081,
+  "lon": -4.677787,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "loch-glascarnoch-viewpoint",
+  "name": "Loch Glascarnoch Viewpoint",
+  "lat": 57.700481,
+  "lon": -4.811023,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "loch-droma-viewpoint",
+  "name": "Loch Droma Viewpoint",
+  "lat": 57.727629,
+  "lon": -4.90711,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "scenic-view-point",
+  "name": "Scenic View Point",
+  "lat": 57.778675,
+  "lon": -5.156201,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "an-teallach-viewpoint",
+  "name": "An Teallach viewpoint",
+  "lat": 57.760129,
+  "lon": -5.123082,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "gruinard-bay-view-point",
+  "name": "Gruinard Bay View Point",
+  "lat": 57.852829,
+  "lon": -5.47189,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "inverewe-garden",
+  "name": "Inverewe Garden",
+  "lat": 57.775744,
+  "lon": -5.602546,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "big-sand-beach",
+  "name": "Big Sand Beach",
+  "lat": 57.739645,
+  "lon": -5.77454,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "opinan-beach",
+  "name": "Opinan Beach",
+  "lat": 57.686966,
+  "lon": -5.783333,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "bealach-na-gaoithe-viewpoint",
+  "name": "Bealach na Gaoithe Viewpoint",
+  "lat": 57.56616,
+  "lon": -5.634707,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "sgurr-na-stri",
+  "name": "Sgurr na Stri",
+  "lat": 57.196151,
+  "lon": -6.140693,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "brodie-castle",
+  "name": "Brodie Castle",
+  "lat": 57.59845,
+  "lon": -3.708956,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "gearrannan-blackhouse-village",
+  "name": "Gearrannan Blackhouse Village",
+  "lat": 58.296336,
+  "lon": -6.791732,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "springbank",
+  "name": "Springbank",
+  "lat": 55.42553,
+  "lon": -5.609285,
+  "category": "distillery",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "sorcha-bakery",
+  "name": "Sorcha Bakery",
+  "lat": 56.417311,
+  "lon": -5.473407,
+  "category": "food",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "gorse-cafe-at-comrie-croft",
+  "name": "Gorse Cafe at Comrie Croft",
+  "lat": 56.384689,
+  "lon": -3.940604,
+  "category": "food",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "crail-harbour-gallery-tearoom",
+  "name": "Crail Harbour Gallery & Tearoom",
+  "lat": 56.257965,
+  "lon": -2.627091,
+  "category": "food",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "st-conan-s-kirk",
+  "name": "St Conan’s Kirk",
+  "lat": 56.395274,
+  "lon": -5.054124,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "leakey-s-bookshop",
+  "name": "Leakey's Bookshop",
+  "lat": 57.480912,
+  "lon": -4.229329,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "lannan-bakery",
+  "name": "Lannan Bakery",
+  "lat": 55.959801,
+  "lon": -3.206687,
+  "category": "food",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "ee-usk",
+  "name": "EE-USK",
+  "lat": 56.414815,
+  "lon": -5.474756,
+  "category": "food",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "oban-chocolate-company",
+  "name": "Oban Chocolate Company",
+  "lat": 56.416536,
+  "lon": -5.473927,
+  "category": "food",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "camusdarach-beach",
+  "name": "Camusdarach Beach",
+  "lat": 56.958049,
+  "lon": -5.84883,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "armadale-ferry-terminal",
+  "name": "Armadale Ferry Terminal",
+  "lat": 57.064507,
+  "lon": -5.895151,
+  "category": "practical",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "girvan",
+  "name": "Girvan",
+  "lat": 55.241315,
+  "lon": -4.855358,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "tay-forest-park",
+  "name": "Tay Forest Park",
+  "lat": 56.605139,
+  "lon": -3.977778,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "cairngorm-mountains",
+  "name": "Cairngorm Mountains",
+  "lat": 57.070174,
+  "lon": -3.60919,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "glen-moray-distillery-ltd",
+  "name": "Glen Moray Distillery Ltd",
+  "lat": 57.645102,
+  "lon": -3.343172,
+  "category": "distillery",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "dowans-hotel-restaurant",
+  "name": "Dowans Hotel & Restaurant",
+  "lat": 57.466447,
+  "lon": -3.232368,
+  "category": "hotel",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "neist-point-lighthouse",
+  "name": "Neist Point Lighthouse",
+  "lat": 57.423388,
+  "lon": -6.788237,
+  "category": "sight",
+  "textType": "long",
+  "note": "Tierbeobachtung (Wale, Delphine)"
+ },
+ {
+  "id": "the-house-of-bruar",
+  "name": "The House of Bruar",
+  "lat": 56.770496,
+  "lon": -3.930524,
+  "category": "practical",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "torabhaig-distillery",
+  "name": "Torabhaig Distillery",
+  "lat": 57.113492,
+  "lon": -5.848764,
+  "category": "distillery",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "broadford-village-car-park",
+  "name": "Broadford Village Car Park",
+  "lat": 57.241379,
+  "lon": -5.908475,
+  "category": "practical",
+  "textType": "short",
+  "note": "lädäli"
+ },
+ {
+  "id": "lochinver",
+  "name": "Lochinver",
+  "lat": 58.152391,
+  "lon": -5.240577,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "crannog-at-garrison-west",
+  "name": "Crannog at Garrison West",
+  "lat": 56.817489,
+  "lon": -5.110697,
+  "category": "food",
+  "textType": "short",
+  "note": "Seafood"
+ },
+ {
+  "id": "skye-turntable-ferry-kylerhea",
+  "name": "Skye Turntable Ferry | Kylerhea",
+  "lat": 57.227712,
+  "lon": -5.659853,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "whitebridge-bar-restaurant",
+  "name": "Whitebridge Bar & Restaurant",
+  "lat": 57.20311,
+  "lon": -4.506091,
+  "category": "food",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "macgregor-s",
+  "name": "MacGregor's",
+  "lat": 57.480654,
+  "lon": -4.228235,
+  "category": "food",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "benriach-distillery",
+  "name": "Benriach Distillery",
+  "lat": 57.609953,
+  "lon": -3.289212,
+  "category": "distillery",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "aldi",
+  "name": "ALDI",
+  "lat": 56.396145,
+  "lon": -3.44266,
+  "category": "practical",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "co-op-food-pitlochry-west-moulin-road",
+  "name": "Co-op Food - Pitlochry - West Moulin Road",
+  "lat": 56.704183,
+  "lon": -3.733924,
+  "category": "practical",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "ledaig",
+  "name": "Ledaig",
+  "lat": 56.469643,
+  "lon": -5.396797,
+  "category": "distillery",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "crofter-s-kitchen-scourie",
+  "name": "Crofter's Kitchen Scourie",
+  "lat": 58.350745,
+  "lon": -5.161182,
+  "category": "food",
+  "textType": "short",
+  "note": "Sehr guter Seafood Shop"
+ },
+ {
+  "id": "cairngorm-mountain-coire-cas-car-park",
+  "name": "Cairngorm Mountain Coire Cas Car Park",
+  "lat": 57.133343,
+  "lon": -3.670233,
+  "category": "practical",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "balblair",
+  "name": "Balblair",
+  "lat": 57.573963,
+  "lon": -3.886443,
+  "category": "distillery",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "glen-nevis-restaurant",
+  "name": "Glen Nevis Restaurant",
+  "lat": 56.801955,
+  "lon": -5.069638,
+  "category": "food",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "skyfall",
+  "name": "Skyfall",
+  "lat": 56.095504,
+  "lon": -3.637971,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "glenlossie",
+  "name": "Glenlossie",
+  "lat": 57.599214,
+  "lon": -3.318296,
+  "category": "distillery",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "fyrish-monument-jubilee-path-car-park",
+  "name": "Fyrish Monument Jubilee Path Car Park",
+  "lat": 57.712121,
+  "lon": -4.305289,
+  "category": "practical",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "wild-scottish-sauna-kingsbarns",
+  "name": "Wild Scottish Sauna - Kingsbarns",
+  "lat": 56.303328,
+  "lon": -2.645179,
+  "category": "food",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "the-highland-crepe-coffee-co",
+  "name": "The Highland Crepe & Coffee Co",
+  "lat": 57.069513,
+  "lon": -4.811674,
+  "category": "food",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "quiraing",
+  "name": "Quiraing",
+  "lat": 57.639736,
+  "lon": -6.274133,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "edradour",
+  "name": "Edradour",
+  "lat": 56.702173,
+  "lon": -3.699381,
+  "category": "distillery",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "the-well-of-seven-heads",
+  "name": "The Well of Seven Heads",
+  "lat": 57.052047,
+  "lon": -4.79659,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "glen-affric",
+  "name": "Glen Affric",
+  "lat": 57.263658,
+  "lon": -4.999046,
+  "category": "nature",
+  "textType": "long",
+  "note": "Wildtierbeobachtung"
+ },
+ {
+  "id": "smoo-cave",
+  "name": "Smoo Cave",
+  "lat": 58.563842,
+  "lon": -4.719866,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "emily-s-byre",
+  "name": "Emily's Byre",
+  "lat": 57.068534,
+  "lon": -4.819169,
+  "category": "food",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "restaurant-at-inverlochy-castle",
+  "name": "Restaurant at Inverlochy Castle",
+  "lat": 56.844366,
+  "lon": -5.054028,
+  "category": "food",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "iain-burnett-highland-chocolatier",
+  "name": "Iain Burnett Highland Chocolatier",
+  "lat": 56.657799,
+  "lon": -3.774887,
+  "category": "food",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "loch-killin-viewpoint",
+  "name": "Loch Killin viewpoint",
+  "lat": 57.169347,
+  "lon": -4.444528,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "glencoe-visitor-centre-national-trust-for-scotland",
+  "name": "Glencoe Visitor Centre - National Trust for Scotland",
+  "lat": 56.671167,
+  "lon": -5.081864,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "monster-fish-chips-co",
+  "name": "Monster Fish & Chips Co.",
+  "lat": 57.146325,
+  "lon": -4.681608,
+  "category": "food",
+  "textType": "short",
+  "note": "Fish & Chips"
+ },
+ {
+  "id": "jaggy-thistle-food-stop",
+  "name": "Jaggy Thistle Food Stop",
+  "lat": 57.097138,
+  "lon": -4.729969,
+  "category": "food",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "rose-street-retail-park",
+  "name": "Rose Street Retail Park",
+  "lat": 57.481229,
+  "lon": -4.226636,
+  "category": "practical",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "skye-ferry",
+  "name": "Skye Ferry",
+  "lat": 57.227757,
+  "lon": -5.664878,
+  "category": "practical",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "highland-folk-museum",
+  "name": "Highland Folk Museum",
+  "lat": 57.0687,
+  "lon": -4.104448,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "dunrobin-castle",
+  "name": "Dunrobin Castle",
+  "lat": 57.985782,
+  "lon": -3.947369,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "morayvia",
+  "name": "Morayvia",
+  "lat": 57.63429,
+  "lon": -3.556789,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "ben-nevis-bar",
+  "name": "Ben Nevis Bar",
+  "lat": 56.816955,
+  "lon": -5.113167,
+  "category": "food",
+  "textType": "short",
+  "note": "Live Musik"
+ },
+ {
+  "id": "craigluscar-activities",
+  "name": "Craigluscar Activities",
+  "lat": 56.101106,
+  "lon": -3.503868,
+  "category": "practical",
+  "textType": "short",
+  "note": "Hoovercraft"
+ },
+ {
+  "id": "loch-morlich",
+  "name": "Loch Morlich",
+  "lat": 57.163325,
+  "lon": -3.714197,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "sealife-adventures",
+  "name": "Sealife Adventures",
+  "lat": 56.308041,
+  "lon": -5.588436,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "meall-fuar-mhonaidh",
+  "name": "Meall Fuar-mhonaidh",
+  "lat": 57.264407,
+  "lon": -4.560041,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "glen-affric-rd-parking",
+  "name": "Glen Affric Rd Parking",
+  "lat": 57.322414,
+  "lon": -4.799712,
+  "category": "practical",
+  "textType": "short",
+  "note": "Wildtierbeobachtung"
+ },
+ {
+  "id": "bunnahabhain-distillery",
+  "name": "Bunnahabhain Distillery",
+  "lat": 55.882905,
+  "lon": -6.126994,
+  "category": "distillery",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "mallaig-pool-leisure",
+  "name": "Mallaig Pool & Leisure",
+  "lat": 57.000364,
+  "lon": -5.831338,
+  "category": "practical",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "relish-portree",
+  "name": "Relish Portree",
+  "lat": 57.412724,
+  "lon": -6.192425,
+  "category": "food",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "lochleven-seafood-caf",
+  "name": "Lochleven Seafood Café",
+  "lat": 56.703506,
+  "lon": -5.078107,
+  "category": "food",
+  "textType": "short",
+  "note": "seafood"
+ },
+ {
+  "id": "pitlochry",
+  "name": "Pitlochry",
+  "lat": 56.701969,
+  "lon": -3.730685,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "mortlach",
+  "name": "Mortlach",
+  "lat": 57.442591,
+  "lon": -3.122724,
+  "category": "distillery",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "the-boathouse-restaurant",
+  "name": "The Boathouse Restaurant",
+  "lat": 57.14583,
+  "lon": -4.674589,
+  "category": "food",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "glenfiddich-distillery",
+  "name": "Glenfiddich Distillery",
+  "lat": 57.455112,
+  "lon": -3.128743,
+  "category": "distillery",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "falkirk-wheel",
+  "name": "Falkirk Wheel",
+  "lat": 56.000356,
+  "lon": -3.841725,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "monkeyface-combat",
+  "name": "MonkeyFace Combat",
+  "lat": 57.357,
+  "lon": -4.197293,
+  "category": "practical",
+  "textType": "short",
+  "note": "Fabio"
+ },
+ {
+  "id": "newburgh-seal-beach",
+  "name": "Newburgh seal beach",
+  "lat": 57.318827,
+  "lon": -1.976992,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "duntulm-castle",
+  "name": "Duntulm Castle",
+  "lat": 57.684268,
+  "lon": -6.346992,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "the-oyster-shed",
+  "name": "The Oyster Shed",
+  "lat": 57.299463,
+  "lon": -6.357731,
+  "category": "food",
+  "textType": "short",
+  "note": "Unbedingt Messer mitnehmen, hat nur so öko Holzgäbäli"
+ },
+ {
+  "id": "phipps-hall-station-road-beauly-iv4-7eh",
+  "name": "Phipps hall, Station Road, Beauly, IV4 7EH",
+  "lat": 57.482645,
+  "lon": -4.46223,
+  "category": "practical",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "salmon-landings",
+  "name": "Salmon Landings",
+  "lat": 58.581628,
+  "lon": -4.014099,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "brodie-countryfare",
+  "name": "Brodie Countryfare",
+  "lat": 57.592806,
+  "lon": -3.713647,
+  "category": "practical",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "the-lochside-brasserie",
+  "name": "The Lochside Brasserie",
+  "lat": 56.978446,
+  "lon": -4.882998,
+  "category": "food",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "dalwhinnie",
+  "name": "Dalwhinnie",
+  "lat": 56.935153,
+  "lon": -4.246233,
+  "category": "distillery",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "the-old-bank-whisky-shop",
+  "name": "The Old Bank Whisky Shop",
+  "lat": 57.609549,
+  "lon": -3.613928,
+  "category": "practical",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "barra-airport",
+  "name": "Barra Airport",
+  "lat": 57.025009,
+  "lon": -7.447525,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "benrinnes",
+  "name": "Benrinnes",
+  "lat": 57.443594,
+  "lon": -3.240265,
+  "category": "distillery",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "balnakeil-beach",
+  "name": "Balnakeil Beach",
+  "lat": 58.575856,
+  "lon": -4.766911,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "hafen-von-gills-bay",
+  "name": "Hafen von Gills Bay",
+  "lat": 58.638776,
+  "lon": -3.161579,
+  "category": "practical",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "uilebheist-distillery-brewery",
+  "name": "Uilebheist Distillery & Brewery",
+  "lat": 57.472957,
+  "lon": -4.226453,
+  "category": "distillery",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "gentlemens-country-clothing-hall",
+  "name": "Gentlemens Country Clothing Hall",
+  "lat": 56.770583,
+  "lon": -3.930536,
+  "category": "practical",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "eden-court-inverness",
+  "name": "Eden Court Inverness",
+  "lat": 57.473072,
+  "lon": -4.23082,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "strathspey-railway-aviemore-station",
+  "name": "Strathspey Railway - Aviemore Station",
+  "lat": 57.188278,
+  "lon": -3.82888,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "faraid-head",
+  "name": "Faraid Head",
+  "lat": 58.599628,
+  "lon": -4.777037,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "tesco-extra",
+  "name": "Tesco Extra",
+  "lat": 56.407909,
+  "lon": -3.478582,
+  "category": "practical",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "kingsbarns-distillery",
+  "name": "Kingsbarns Distillery",
+  "lat": 56.287099,
+  "lon": -2.642892,
+  "category": "distillery",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "glencadam",
+  "name": "Glencadam",
+  "lat": 56.736311,
+  "lon": -2.653509,
+  "category": "distillery",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "speyside-cooperage-visitor-centre",
+  "name": "Speyside Cooperage Visitor Centre",
+  "lat": 57.48259,
+  "lon": -3.180693,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "dailuaine",
+  "name": "Dailuaine",
+  "lat": 57.452705,
+  "lon": -3.272378,
+  "category": "distillery",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "lean-to-coffee-skye-cafe",
+  "name": "Lean To Coffee - Skye Cafe",
+  "lat": 57.246381,
+  "lon": -5.83034,
+  "category": "food",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "forth-bridge",
+  "name": "Forth Bridge",
+  "lat": 55.999783,
+  "lon": -3.38827,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "tomintoul",
+  "name": "Tomintoul",
+  "lat": 57.251933,
+  "lon": -3.379324,
+  "category": "distillery",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "fiddlers-highland-restaurant",
+  "name": "Fiddlers Highland Restaurant",
+  "lat": 57.335588,
+  "lon": -4.47967,
+  "category": "food",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "the-lovat-hotel-restaurant",
+  "name": "The Lovat Hotel & Restaurant",
+  "lat": 57.143793,
+  "lon": -4.682343,
+  "category": "hotel",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "gellions-bar",
+  "name": "Gellions Bar",
+  "lat": 57.477473,
+  "lon": -4.225978,
+  "category": "food",
+  "textType": "short",
+  "note": "Live Musik"
+ },
+ {
+  "id": "skyeskyns",
+  "name": "Skyeskyns",
+  "lat": 57.519189,
+  "lon": -6.571258,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "behind-the-radar",
+  "name": "Behind the Radar",
+  "lat": 57.481168,
+  "lon": -4.198882,
+  "category": "food",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "ben-nevis-distillery",
+  "name": "Ben Nevis Distillery",
+  "lat": 56.83501,
+  "lon": -5.073178,
+  "category": "distillery",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "jupiter-artland",
+  "name": "Jupiter Artland",
+  "lat": 55.90414,
+  "lon": -3.421373,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "bealach-na-ba-viewpoint",
+  "name": "Bealach na Ba Viewpoint",
+  "lat": 57.418747,
+  "lon": -5.708785,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "tomatin",
+  "name": "Tomatin",
+  "lat": 57.3336,
+  "lon": -3.989204,
+  "category": "distillery",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "parkplatz-plodda-falls",
+  "name": "Parkplatz Plodda Falls",
+  "lat": 57.272469,
+  "lon": -4.85455,
+  "category": "practical",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "isle-of-jura",
+  "name": "Isle of Jura",
+  "lat": 55.832673,
+  "lon": -5.951693,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "apple-cross-beach",
+  "name": "Apple Cross Beach",
+  "lat": 56.122443,
+  "lon": -3.946937,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "waterfall",
+  "name": "Waterfall",
+  "lat": 57.41675,
+  "lon": -6.187428,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "east-beach-car-park",
+  "name": "East Beach Car Park",
+  "lat": 57.711452,
+  "lon": -3.433615,
+  "category": "practical",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "raigmore-hospital-emergency-department",
+  "name": "Raigmore Hospital Emergency Department",
+  "lat": 57.474796,
+  "lon": -4.19357,
+  "category": "practical",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "dewar-s-aberfeldy-distillery",
+  "name": "Dewar's Aberfeldy Distillery",
+  "lat": 56.624083,
+  "lon": -3.851957,
+  "category": "distillery",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "the-old-mill-inn",
+  "name": "The Old Mill Inn",
+  "lat": 56.703788,
+  "lon": -3.734299,
+  "category": "food",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "highland-wildlife-park",
+  "name": "Highland Wildlife Park",
+  "lat": 57.109895,
+  "lon": -3.97582,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "corrimoney-church",
+  "name": "Corrimoney church",
+  "lat": 57.333356,
+  "lon": -4.673482,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "the-scotch-whisky-experience",
+  "name": "The Scotch Whisky Experience",
+  "lat": 55.948743,
+  "lon": -3.195875,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "pulteney",
+  "name": "Pulteney",
+  "lat": 58.434436,
+  "lon": -3.084699,
+  "category": "distillery",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "glenmorangie",
+  "name": "Glenmorangie",
+  "lat": 57.826682,
+  "lon": -4.078877,
+  "category": "distillery",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "wdc-scottish-dolphin-centre",
+  "name": "WDC Scottish Dolphin Centre",
+  "lat": 57.673489,
+  "lon": -3.09305,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "the-lock-inn",
+  "name": "The Lock Inn",
+  "lat": 57.144588,
+  "lon": -4.681953,
+  "category": "food",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "the-boatshed",
+  "name": "The Boatshed",
+  "lat": 56.152618,
+  "lon": -4.907003,
+  "category": "food",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "ardmair-beach",
+  "name": "Ardmair Beach",
+  "lat": 57.932817,
+  "lon": -5.194988,
+  "category": "nature",
+  "textType": "long",
+  "note": "strand"
+ },
+ {
+  "id": "suidhe-viewpoint",
+  "name": "Suidhe Viewpoint",
+  "lat": 57.159455,
+  "lon": -4.565,
+  "category": "nature",
+  "textType": "long",
+  "note": "Nordlichter können hier sichtbar sein"
+ },
+ {
+  "id": "the-victorian-market",
+  "name": "The Victorian Market",
+  "lat": 57.479095,
+  "lon": -4.225632,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "cramond-island",
+  "name": "Cramond Island",
+  "lat": 55.992815,
+  "lon": -3.289735,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "belford-hospital",
+  "name": "Belford Hospital",
+  "lat": 56.81925,
+  "lon": -5.105322,
+  "category": "practical",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "dolphin-view-point",
+  "name": "Dolphin View Point",
+  "lat": 57.574137,
+  "lon": -4.091792,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "landmark-forest-adventure-park",
+  "name": "Landmark Forest Adventure Park",
+  "lat": 57.277705,
+  "lon": -3.813101,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "rothiemurchus",
+  "name": "Rothiemurchus",
+  "lat": 57.17648,
+  "lon": -3.818574,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "caol-ila",
+  "name": "Caol Ila",
+  "lat": 55.853134,
+  "lon": -6.110857,
+  "category": "distillery",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "salmon-ladder-at-pitlochry-dam",
+  "name": "Salmon Ladder at Pitlochry Dam",
+  "lat": 56.698875,
+  "lon": -3.74047,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "scottish-antiques-arts-centre",
+  "name": "Scottish Antiques & Arts Centre",
+  "lat": 56.201443,
+  "lon": -4.071251,
+  "category": "practical",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "the-dundonnell-hotel",
+  "name": "The Dundonnell Hotel",
+  "lat": 57.839449,
+  "lon": -5.212043,
+  "category": "hotel",
+  "textType": "short",
+  "note": ""
+ },
+ {
+  "id": "rubha-hunish",
+  "name": "Rubha Hunish",
+  "lat": 57.707264,
+  "lon": -6.355158,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "saint-mary-saint-finnan-church",
+  "name": "Saint Mary & Saint Finnan Church",
+  "lat": 56.871296,
+  "lon": -5.441623,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "balmoral-castle",
+  "name": "Balmoral Castle",
+  "lat": 57.040696,
+  "lon": -3.230119,
+  "category": "sight",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "otter-hide",
+  "name": "Otter Hide",
+  "lat": 57.579982,
+  "lon": -3.639277,
+  "category": "nature",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "brennerei-lagavulin",
+  "name": "Brennerei Lagavulin",
+  "lat": 55.635525,
+  "lon": -6.126048,
+  "category": "distillery",
+  "textType": "long",
+  "note": ""
+ },
+ {
+  "id": "hootananny",
+  "name": "Hootananny",
+  "lat": 57.479061,
+  "lon": -4.227299,
+  "category": "food",
+  "textType": "short",
+  "note": "Live Musik"
+ },
+ {
+  "id": "bothy-restaurant-bar",
+  "name": "Bothy Restaurant & Bar",
+  "lat": 57.14467,
+  "lon": -4.681082,
+  "category": "food",
+  "textType": "short",
+  "note": "Pub"
+ }
+]

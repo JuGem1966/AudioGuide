@@ -1,0 +1,158 @@
+{
+ "kind": "short",
+ "places": [
+  {
+   "id": "the-house-of-bruar",
+   "name": "The House of Bruar",
+   "lat": 56.770496,
+   "lon": -3.930524,
+   "category": "practical",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "broadford-village-car-park",
+   "name": "Broadford Village Car Park",
+   "lat": 57.241379,
+   "lon": -5.908475,
+   "category": "practical",
+   "textType": "short",
+   "note": "lädäli"
+  },
+  {
+   "id": "crannog-at-garrison-west",
+   "name": "Crannog at Garrison West",
+   "lat": 56.817489,
+   "lon": -5.110697,
+   "category": "food",
+   "textType": "short",
+   "note": "Seafood"
+  },
+  {
+   "id": "whitebridge-bar-restaurant",
+   "name": "Whitebridge Bar & Restaurant",
+   "lat": 57.20311,
+   "lon": -4.506091,
+   "category": "food",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "macgregor-s",
+   "name": "MacGregor's",
+   "lat": 57.480654,
+   "lon": -4.228235,
+   "category": "food",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "aldi",
+   "name": "ALDI",
+   "lat": 56.396145,
+   "lon": -3.44266,
+   "category": "practical",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "co-op-food-pitlochry-west-moulin-road",
+   "name": "Co-op Food - Pitlochry - West Moulin Road",
+   "lat": 56.704183,
+   "lon": -3.733924,
+   "category": "practical",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "crofter-s-kitchen-scourie",
+   "name": "Crofter's Kitchen Scourie",
+   "lat": 58.350745,
+   "lon": -5.161182,
+   "category": "food",
+   "textType": "short",
+   "note": "Sehr guter Seafood Shop"
+  },
+  {
+   "id": "cairngorm-mountain-coire-cas-car-park",
+   "name": "Cairngorm Mountain Coire Cas Car Park",
+   "lat": 57.133343,
+   "lon": -3.670233,
+   "category": "practical",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "glen-nevis-restaurant",
+   "name": "Glen Nevis Restaurant",
+   "lat": 56.801955,
+   "lon": -5.069638,
+   "category": "food",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "fyrish-monument-jubilee-path-car-park",
+   "name": "Fyrish Monument Jubilee Path Car Park",
+   "lat": 57.712121,
+   "lon": -4.305289,
+   "category": "practical",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "wild-scottish-sauna-kingsbarns",
+   "name": "Wild Scottish Sauna - Kingsbarns",
+   "lat": 56.303328,
+   "lon": -2.645179,
+   "category": "food",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "the-highland-crepe-coffee-co",
+   "name": "The Highland Crepe & Coffee Co",
+   "lat": 57.069513,
+   "lon": -4.811674,
+   "category": "food",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "emily-s-byre",
+   "name": "Emily's Byre",
+   "lat": 57.068534,
+   "lon": -4.819169,
+   "category": "food",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "restaurant-at-inverlochy-castle",
+   "name": "Restaurant at Inverlochy Castle",
+   "lat": 56.844366,
+   "lon": -5.054028,
+   "category": "food",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "iain-burnett-highland-chocolatier",
+   "name": "Iain Burnett Highland Chocolatier",
+   "lat": 56.657799,
+   "lon": -3.774887,
+   "category": "food",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "monster-fish-chips-co",
+   "name": "Monster Fish & Chips Co.",
+   "lat": 57.146325,
+   "lon": -4.681608,
+   "category": "food",
+   "textType": "short",
+   "note": "Fish & Chips"
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "kind": "long",
+ "places": [
+  {
+   "id": "loch-killin-viewpoint",
+   "name": "Loch Killin viewpoint",
+   "lat": 57.169347,
+   "lon": -4.444528,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "glencoe-visitor-centre-national-trust-for-scotland",
+   "name": "Glencoe Visitor Centre - National Trust for Scotland",
+   "lat": 56.671167,
+   "lon": -5.081864,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "highland-folk-museum",
+   "name": "Highland Folk Museum",
+   "lat": 57.0687,
+   "lon": -4.104448,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "dunrobin-castle",
+   "name": "Dunrobin Castle",
+   "lat": 57.985782,
+   "lon": -3.947369,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "morayvia",
+   "name": "Morayvia",
+   "lat": 57.63429,
+   "lon": -3.556789,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "loch-morlich",
+   "name": "Loch Morlich",
+   "lat": 57.163325,
+   "lon": -3.714197,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "sealife-adventures",
+   "name": "Sealife Adventures",
+   "lat": 56.308041,
+   "lon": -5.588436,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "meall-fuar-mhonaidh",
+   "name": "Meall Fuar-mhonaidh",
+   "lat": 57.264407,
+   "lon": -4.560041,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "bunnahabhain-distillery",
+   "name": "Bunnahabhain Distillery",
+   "lat": 55.882905,
+   "lon": -6.126994,
+   "category": "distillery",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "pitlochry",
+   "name": "Pitlochry",
+   "lat": 56.701969,
+   "lon": -3.730685,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  }
+ ]
+}

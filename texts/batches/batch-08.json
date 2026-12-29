@@ -1,0 +1,95 @@
+{
+ "kind": "long",
+ "places": [
+  {
+   "id": "uilebheist-distillery-brewery",
+   "name": "Uilebheist Distillery & Brewery",
+   "lat": 57.472957,
+   "lon": -4.226453,
+   "category": "distillery",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "eden-court-inverness",
+   "name": "Eden Court Inverness",
+   "lat": 57.473072,
+   "lon": -4.23082,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "strathspey-railway-aviemore-station",
+   "name": "Strathspey Railway - Aviemore Station",
+   "lat": 57.188278,
+   "lon": -3.82888,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "faraid-head",
+   "name": "Faraid Head",
+   "lat": 58.599628,
+   "lon": -4.777037,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "kingsbarns-distillery",
+   "name": "Kingsbarns Distillery",
+   "lat": 56.287099,
+   "lon": -2.642892,
+   "category": "distillery",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "glencadam",
+   "name": "Glencadam",
+   "lat": 56.736311,
+   "lon": -2.653509,
+   "category": "distillery",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "speyside-cooperage-visitor-centre",
+   "name": "Speyside Cooperage Visitor Centre",
+   "lat": 57.48259,
+   "lon": -3.180693,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "dailuaine",
+   "name": "Dailuaine",
+   "lat": 57.452705,
+   "lon": -3.272378,
+   "category": "distillery",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "forth-bridge",
+   "name": "Forth Bridge",
+   "lat": 55.999783,
+   "lon": -3.38827,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "tomintoul",
+   "name": "Tomintoul",
+   "lat": 57.251933,
+   "lon": -3.379324,
+   "category": "distillery",
+   "textType": "long",
+   "note": ""
+  }
+ ]
+}

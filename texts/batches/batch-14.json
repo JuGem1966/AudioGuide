@@ -1,0 +1,158 @@
+{
+ "kind": "short",
+ "places": [
+  {
+   "id": "jaggy-thistle-food-stop",
+   "name": "Jaggy Thistle Food Stop",
+   "lat": 57.097138,
+   "lon": -4.729969,
+   "category": "food",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "rose-street-retail-park",
+   "name": "Rose Street Retail Park",
+   "lat": 57.481229,
+   "lon": -4.226636,
+   "category": "practical",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "skye-ferry",
+   "name": "Skye Ferry",
+   "lat": 57.227757,
+   "lon": -5.664878,
+   "category": "practical",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "ben-nevis-bar",
+   "name": "Ben Nevis Bar",
+   "lat": 56.816955,
+   "lon": -5.113167,
+   "category": "food",
+   "textType": "short",
+   "note": "Live Musik"
+  },
+  {
+   "id": "craigluscar-activities",
+   "name": "Craigluscar Activities",
+   "lat": 56.101106,
+   "lon": -3.503868,
+   "category": "practical",
+   "textType": "short",
+   "note": "Hoovercraft"
+  },
+  {
+   "id": "glen-affric-rd-parking",
+   "name": "Glen Affric Rd Parking",
+   "lat": 57.322414,
+   "lon": -4.799712,
+   "category": "practical",
+   "textType": "short",
+   "note": "Wildtierbeobachtung"
+  },
+  {
+   "id": "mallaig-pool-leisure",
+   "name": "Mallaig Pool & Leisure",
+   "lat": 57.000364,
+   "lon": -5.831338,
+   "category": "practical",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "relish-portree",
+   "name": "Relish Portree",
+   "lat": 57.412724,
+   "lon": -6.192425,
+   "category": "food",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "lochleven-seafood-caf",
+   "name": "Lochleven Seafood Café",
+   "lat": 56.703506,
+   "lon": -5.078107,
+   "category": "food",
+   "textType": "short",
+   "note": "seafood"
+  },
+  {
+   "id": "the-boathouse-restaurant",
+   "name": "The Boathouse Restaurant",
+   "lat": 57.14583,
+   "lon": -4.674589,
+   "category": "food",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "monkeyface-combat",
+   "name": "MonkeyFace Combat",
+   "lat": 57.357,
+   "lon": -4.197293,
+   "category": "practical",
+   "textType": "short",
+   "note": "Fabio"
+  },
+  {
+   "id": "the-oyster-shed",
+   "name": "The Oyster Shed",
+   "lat": 57.299463,
+   "lon": -6.357731,
+   "category": "food",
+   "textType": "short",
+   "note": "Unbedingt Messer mitnehmen, hat nur so öko Holzgäbäli"
+  },
+  {
+   "id": "phipps-hall-station-road-beauly-iv4-7eh",
+   "name": "Phipps hall, Station Road, Beauly, IV4 7EH",
+   "lat": 57.482645,
+   "lon": -4.46223,
+   "category": "practical",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "brodie-countryfare",
+   "name": "Brodie Countryfare",
+   "lat": 57.592806,
+   "lon": -3.713647,
+   "category": "practical",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "the-lochside-brasserie",
+   "name": "The Lochside Brasserie",
+   "lat": 56.978446,
+   "lon": -4.882998,
+   "category": "food",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "the-old-bank-whisky-shop",
+   "name": "The Old Bank Whisky Shop",
+   "lat": 57.609549,
+   "lon": -3.613928,
+   "category": "practical",
+   "textType": "short",
+   "note": ""
+  },
+  {
+   "id": "hafen-von-gills-bay",
+   "name": "Hafen von Gills Bay",
+   "lat": 58.638776,
+   "lon": -3.161579,
+   "category": "practical",
+   "textType": "short",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "kind": "short",
+ "places": [
+  {
+   "id": "bothy-restaurant-bar",
+   "name": "Bothy Restaurant & Bar",
+   "lat": 57.14467,
+   "lon": -4.681082,
+   "category": "food",
+   "textType": "short",
+   "note": "Pub"
+  }
+ ]
+}

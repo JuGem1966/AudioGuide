@@ -1,0 +1,95 @@
+{
+ "kind": "long",
+ "places": [
+  {
+   "id": "dunvegan-castle",
+   "name": "Dunvegan Castle",
+   "lat": 57.448425,
+   "lon": -6.590076,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "falls-of-clyde-viewpoint",
+   "name": "Falls of Clyde Viewpoint",
+   "lat": 55.661695,
+   "lon": -3.780383,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "inveraray-castle",
+   "name": "Inveraray Castle",
+   "lat": 56.237459,
+   "lon": -5.073508,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "tobermory",
+   "name": "Tobermory",
+   "lat": 56.622818,
+   "lon": -6.068154,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "west-highland-museum",
+   "name": "West Highland Museum",
+   "lat": 56.81763,
+   "lon": -5.111046,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "falls-of-foyers",
+   "name": "Falls of Foyers",
+   "lat": 57.248859,
+   "lon": -4.491402,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "eilean-na-mòine",
+   "name": "Eilean na Mòine",
+   "lat": 57.528497,
+   "lon": -7.346351,
+   "category": "sight",
+   "textType": "long",
+   "note": "Dumbledores grab"
+  },
+  {
+   "id": "great-glen-distillery-scotlands-smallest-craft-distillery",
+   "name": "Great Glen Distillery - Scotlands Smallest Craft Distillery",
+   "lat": 57.337495,
+   "lon": -4.478473,
+   "category": "distillery",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "glen-ord",
+   "name": "Glen Ord",
+   "lat": 57.52259,
+   "lon": -4.474047,
+   "category": "distillery",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "the-kelpies",
+   "name": "The Kelpies",
+   "lat": 56.019136,
+   "lon": -3.755499,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  }
+ ]
+}

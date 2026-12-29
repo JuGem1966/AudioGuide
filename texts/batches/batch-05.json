@@ -1,0 +1,95 @@
+{
+ "kind": "long",
+ "places": [
+  {
+   "id": "benriach-distillery",
+   "name": "Benriach Distillery",
+   "lat": 57.609953,
+   "lon": -3.289212,
+   "category": "distillery",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "ledaig",
+   "name": "Ledaig",
+   "lat": 56.469643,
+   "lon": -5.396797,
+   "category": "distillery",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "balblair",
+   "name": "Balblair",
+   "lat": 57.573963,
+   "lon": -3.886443,
+   "category": "distillery",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "skyfall",
+   "name": "Skyfall",
+   "lat": 56.095504,
+   "lon": -3.637971,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "glenlossie",
+   "name": "Glenlossie",
+   "lat": 57.599214,
+   "lon": -3.318296,
+   "category": "distillery",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "quiraing",
+   "name": "Quiraing",
+   "lat": 57.639736,
+   "lon": -6.274133,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "edradour",
+   "name": "Edradour",
+   "lat": 56.702173,
+   "lon": -3.699381,
+   "category": "distillery",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "the-well-of-seven-heads",
+   "name": "The Well of Seven Heads",
+   "lat": 57.052047,
+   "lon": -4.79659,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "glen-affric",
+   "name": "Glen Affric",
+   "lat": 57.263658,
+   "lon": -4.999046,
+   "category": "nature",
+   "textType": "long",
+   "note": "Wildtierbeobachtung"
+  },
+  {
+   "id": "smoo-cave",
+   "name": "Smoo Cave",
+   "lat": 58.563842,
+   "lon": -4.719866,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  }
+ ]
+}

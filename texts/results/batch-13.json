@@ -1,0 +1,70 @@
+[
+ {
+  "id": "the-house-of-bruar",
+  "text": "Das House of Bruar ist ein großes, bekanntes Einkaufszentrum direkt an der A9 nördlich von Pitlochry, oft als Schottlands schickstes Kaufhaus bezeichnet. Hier findest du neben Highland-Mode, Tweed und Wollwaren auch einen Lebensmittelmarkt mit regionalen Spezialitäten, einen Fischladen und mehrere Cafés. Es ist ein beliebter Zwischenstopp auf dem Weg in die Highlands – ideal für eine Kaffeepause und um Proviant für die Weiterreise zu kaufen."
+ },
+ {
+  "id": "broadford-village-car-park",
+  "text": "Dieser Parkplatz liegt zentral im Dorf Broadford, dem größten Ort auf der Isle of Skye, und eignet sich als Ausgangspunkt für Spaziergänge durch den Ort. In unmittelbarer Nähe findest du ein kleines Lädeli für den täglichen Bedarf sowie Cafés und Geschäfte rund um den Hafen. Broadford ist auch praktisch als Stopp, um die Tankstelle, die Apotheke oder Einkäufe zu erledigen, bevor es weiter in die schrofferen Teile der Insel geht."
+ },
+ {
+  "id": "crannog-at-garrison-west",
+  "text": "Das Crannog am Garrison West ist ein Restaurant mit Fokus auf Seafood, direkt an der Uferpromenade von Fort William gelegen – mit schöner Aussicht über den Loch Linnhe. Besonders beliebt sind frische, regional gefangene Meeresfrüchte und Fisch, klassisch schottisch zubereitet. Nach einer Wanderung am Ben Nevis oder rund um Fort William ist es ein schöner Ort für ein ausgiebiges Abendessen am Wasser."
+ },
+ {
+  "id": "whitebridge-bar-restaurant",
+  "text": "Das Whitebridge Bar and Restaurant liegt in der kleinen Ortschaft Whitebridge am Ufer des Loch Ness, direkt an der Straße zwischen Fort Augustus und Inverness. Es ist ein typisch schottisches Pub-Restaurant mit warmer Küche, in dem sich auch Einheimische treffen. Ein gemütlicher Stopp für Mittagessen oder einen Drink – die Lage direkt am Loch macht ihn auch im September reizvoll."
+ },
+ {
+  "id": "macgregor-s",
+  "text": "MacGregor's ist ein Restaurant und Café in Inverness, der Hauptstadt der Highlands, in fußläufiger Nähe zur Stadtmitte und zum Fluss Ness. Es steht für ungezwungenes Essen mit regionalen Zutaten, von Frühstück über Mittagessen bis zum Abendessen. Ein praktischer und beliebter Stopp während eines Stadtbummels durch Inverness."
+ },
+ {
+  "id": "aldi",
+  "text": "Dieser ALDI liegt in Perth, an der A9 gelegen, und ist ein praktischer Stopp, um günstig Proviant, Getränke und Snacks für die Weiterreise einzukaufen. Als großer Discounter bietet er alles Nötige für ein Picknick oder die Selbstverpflegung unterwegs. Vor allem vor Ausflügen in abgelegenere Regionen lohnt es sich, hier einzudecken."
+ },
+ {
+  "id": "co-op-food-pitlochry-west-moulin-road",
+  "text": "Dieser Co-op Food-Laden in Pitlochry liegt am West Moulin Road, nur wenige Gehminuten von der belebten Atholl Road mit ihren Whiskyläden entfernt. Er bietet einen guten Mix aus frischen Lebensmitteln, Fertiggerichten und lokalem Sortiment – praktisch für den täglichen Bedarf während des Aufenthalts in Pitlochry. Auch regionale Produkte und Snacks für Wanderungen finden sich hier."
+ },
+ {
+  "id": "crofter-s-kitchen-scourie",
+  "text": "Das Crofter's Kitchen in Scourie im äußersten Nordwesten der Highlands ist ein sehr guter Seafood-Laden und Café, bekannt für frischen Fisch und regionale Spezialitäten aus den Gewässern vor der Küste. Wer unterwegs an der North Coast 500 Route ist, findet hier eine willkommene Abwechslung zu den sonst eher dünnen Essensmöglichkeiten in dieser Gegend. Frische Meeresfrüchte zum Mitnehmen oder vor Ort genießen – ein Geheimtipp für Feinschmecker."
+ },
+ {
+  "id": "cairngorm-mountain-coire-cas-car-park",
+  "text": "Der Coire Cas Car Park ist der zentrale Parkplatz am Fuß des Cairngorm Mountain bei Aviemore und Ausgangspunkt für Wanderungen, den Aufstieg zum Cairn Gorm und im Winter für den Wintersport. Von hier starten auch der alte Sessellift und im Winter die Zugänge zur Skianlage. Im September ist die Gegend ein beliebtes Ziel für Bergwanderer – kleid dich entsprechend, das Wetter auf dem Plateau kann schnell umschlagen."
+ },
+ {
+  "id": "glen-nevis-restaurant",
+  "text": "Das Glen Nevis Restaurant liegt im Glen Nevis, dem bekannten Tal unterhalb des Ben Nevis bei Fort William, und ist ein beliebter Stopp für Wanderer und Touristen. Es serviert klassische, herzhafte Küche – ideal als Stärkung vor oder nach dem Besuch der Steall Falls oder einer Tour auf den Ben Nevis. Die Lage inmitten der Berglandschaft macht den Besuch besonders reizvoll."
+ },
+ {
+  "id": "fyrish-monument-jubilee-path-car-park",
+  "text": "Dieser Parkplatz am Fuß des Fyrish Hill bei Alness ist der Startpunkt des beliebten Jubilee Path hinauf zum Fyrish Monument, einem markanten Denkmal aus dem achtzehnten Jahrhundert mit weitem Blick über den Cromarty Firth. Die Wanderung hinauf und zurück dauert etwa anderthalb bis zwei Stunden und lohnt sich besonders bei klarem Wetter. Im September sind die Hänge oft ruhig und die Sicht bei gutem Wetter fantastisch."
+ },
+ {
+  "id": "wild-scottish-sauna-kingsbarns",
+  "text": "Wild Scottish Sauna in Kingsbarns an der Ostküste von Fife bietet Saunen am und nahe dem Strand – ein ganz besonderes Erlebnis mit Blick auf die Nordsee. Nach der heißen Sauna kannst du dich im kühlen Meerwasser erfrischen, eine Praxis, die in Skandinavien längst Kult ist. Ein ungewöhnlicher und erfrischender Stopp auf einer Küstenreise entlang der East Neuk von Fife."
+ },
+ {
+  "id": "the-highland-crepe-coffee-co",
+  "text": "Das Highland Crepe and Coffee Co ist ein charmantes Café in Spean Bridge, bekannt für hausgemachte Crêpes und guten Kaffee. Es liegt verkehrsgünstig an der Route von Fort William Richtung Skye oder Great Glen und eignet sich perfekt für eine Frühstücks- oder Kaffeepause. Die ungezwungene Atmosphäre und die frischen Crêpes mit süßen und herzhaften Füllungen machen es zu einem beliebten Stopp."
+ },
+ {
+  "id": "emily-s-byre",
+  "text": "Emily's Byre in Spean Bridge ist ein kleines, familiengeführtes Café und Restaurant mit regionalem Charme, das sich auf hausgemachte Küche und Kuchen spezialisiert hat. Es ist ein liebenswerter Ort für Lunch oder Kaffee und Kuchen, ganz in der Nähe zum Commando Memorial. Wer die Gegend rund um Spean Bridge erkundet, findet hier eine herzliche, entspannte Atmosphäre."
+ },
+ {
+  "id": "restaurant-at-inverlochy-castle",
+  "text": "Das Restaurant im Inverlochy Castle bei Fort William gehört zu den exklusivsten Adressen der Highlands und ist für seine ausgezeichnete Küche bekannt. Es befindet sich in einem romantischen Herrenhaus aus dem neunzehnten Jahrhundert, eingebettet in einem großen Park mit Blick auf Ben Nevis. Ein Besuch hier ist ein besonderes Erlebnis – angemessene Kleidung wird erwartet und eine Reservierung ist dringend zu empfehlen."
+ },
+ {
+  "id": "iain-burnett-highland-chocolatier",
+  "text": "Der Highland Chocolatier Iain Burnett hat seine Manufaktur in Grandtully bei Pitlochry und gilt als einer der besten Schokoladenmacher Großbritanniens. In der Chocolaterie kannst du seine berühmten Pralinen und Trüffel probieren, hinter die Glasfenster der Werkstatt blicken und Souvenirs kaufen. Ein süßer Stopp auf jedem Perthshire-Programm – die Verkostung ist ein Erlebnis für sich."
+ },
+ {
+  "id": "monster-fish-chips-co",
+  "text": "Das Monster Fish and Chips Co. ist ein beliebter Imbiss in Fort Augustus am südlichen Ende des Loch Ness, bekannt für großzügige Portionen frisch frittierter Fish and Chips. Es ist der ideale Zwischenstopp, während du die Schleusen des Caledonian Canal beobachtest oder auf Monsterjagd am Loch Ness bist. Einfach, herzhaft und typisch schottisch – perfekt für eine unkomplizierte Mahlzeit zwischendurch."
+ }
+]

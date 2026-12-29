@@ -1,0 +1,17 @@
+{
+  "name": "AudioGuide Schottland",
+  "short_name": "AudioGuide",
+  "description": "Standortbasierter Audio-Reiseführer für Schottland – erkennt, wo du bist, und liest Informationen zum Ort vor.",
+  "lang": "de",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#123524",
+  "theme_color": "#123524",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

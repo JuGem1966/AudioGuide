@@ -1,0 +1,95 @@
+{
+ "kind": "long",
+ "places": [
+  {
+   "id": "skyeskyns",
+   "name": "Skyeskyns",
+   "lat": 57.519189,
+   "lon": -6.571258,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "ben-nevis-distillery",
+   "name": "Ben Nevis Distillery",
+   "lat": 56.83501,
+   "lon": -5.073178,
+   "category": "distillery",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "jupiter-artland",
+   "name": "Jupiter Artland",
+   "lat": 55.90414,
+   "lon": -3.421373,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "bealach-na-ba-viewpoint",
+   "name": "Bealach na Ba Viewpoint",
+   "lat": 57.418747,
+   "lon": -5.708785,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "tomatin",
+   "name": "Tomatin",
+   "lat": 57.3336,
+   "lon": -3.989204,
+   "category": "distillery",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "isle-of-jura",
+   "name": "Isle of Jura",
+   "lat": 55.832673,
+   "lon": -5.951693,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "apple-cross-beach",
+   "name": "Apple Cross Beach",
+   "lat": 56.122443,
+   "lon": -3.946937,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "waterfall",
+   "name": "Waterfall",
+   "lat": 57.41675,
+   "lon": -6.187428,
+   "category": "nature",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "dewar-s-aberfeldy-distillery",
+   "name": "Dewar's Aberfeldy Distillery",
+   "lat": 56.624083,
+   "lon": -3.851957,
+   "category": "distillery",
+   "textType": "long",
+   "note": ""
+  },
+  {
+   "id": "highland-wildlife-park",
+   "name": "Highland Wildlife Park",
+   "lat": 57.109895,
+   "lon": -3.97582,
+   "category": "sight",
+   "textType": "long",
+   "note": ""
+  }
+ ]
+}
