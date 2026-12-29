@@ -26,6 +26,8 @@
           <option value="100">100 m</option>
           <option value="250" selected>250 m</option>
           <option value="500">500 m</option>
+          <option value="1000">1 km</option>
+          <option value="2000">2 km</option>
         </select>
       </label>
       <button id="btn-map-toggle" class="btn-map-toggle">Karte</button>
@@ -34,6 +36,7 @@
 
   <div id="map-view" class="map-view hidden">
     <div id="map"></div>
+    <div id="map-error" class="map-error hidden"></div>
     <div id="map-legend" class="map-legend"></div>
     <button id="btn-recenter" class="btn-recenter hidden" aria-label="Auf Standort zentrieren">◎</button>
     <button id="btn-map-close" class="btn-map-close" aria-label="Karte schließen">✕</button>

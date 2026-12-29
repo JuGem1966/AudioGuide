@@ -42,7 +42,7 @@ function loadSettings() {
   try {
     const s = JSON.parse(localStorage.getItem(LS_SETTINGS) || "{}");
     if (typeof s.enabled === "boolean") state.auto.enabled = s.enabled;
-    if ([100, 250, 500].includes(s.radius)) state.auto.radius = s.radius;
+    if ([100, 250, 500, 1000, 2000].includes(s.radius)) state.auto.radius = s.radius;
   } catch (e) { /* Defaults behalten */ }
 }
 
@@ -350,11 +350,21 @@ let mapFollow = true;
 
 function initMap() {
   if (map) return;
+  if (typeof L === "undefined") {
+    showMapError(
+      "Karten-Bibliothek (Leaflet) nicht gefunden. Beim Hochladen den Ordner „vendor/“ mitkopieren."
+    );
+    return;
+  }
   map = L.map("map", { zoomControl: true });
-  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+  const tiles = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 19,
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-Mitwirkende',
   }).addTo(map);
+  // Hinweis, wenn Kacheln nicht laden (z. B. offline).
+  tiles.on("tileerror", () => {
+    showMapError("Kartenkacheln konnten nicht geladen werden – Internetverbindung prüfen.");
+  });
 
   state.points.forEach((p) => {
     const m = L.circleMarker([p.lat, p.lon], {
@@ -430,27 +440,41 @@ function centerOnPosition() {
   map.setView([state.position.lat, state.position.lon], z ? Math.max(z, 14) : 14);
 }
 
+function showMapError(text) {
+  const el = document.getElementById("map-error");
+  if (!el) return;
+  el.textContent = text;
+  el.classList.remove("hidden");
+}
+
+function clearMapError() {
+  const el = document.getElementById("map-error");
+  if (el) el.classList.add("hidden");
+}
+
 function openMap() {
   els.mapView.classList.remove("hidden");
   els.mainView.classList.add("hidden");
-  if (!map) {
-    initMap();
-    buildLegend();
-  }
+  clearMapError();
   // Nach dem Einblenden Groesse neu berechnen (sonst graue Kachel).
   setTimeout(() => {
-    if (!map) {
-      initMap();
-      buildLegend();
-    }
-    map.invalidateSize();
-    if (state.position) {
-      centerOnPosition();
-      updateUserMarker();
-    } else {
-      // Kein Standort: ganz Schottland zeigen.
-      const bounds = L.latLngBounds(state.points.map((p) => [p.lat, p.lon]));
-      map.fitBounds(bounds.pad(0.15));
+    try {
+      if (!map) {
+        initMap();
+        buildLegend();
+      }
+      if (!map) return; // initMap ist fehlgeschlagen und hat einen Hinweis gezeigt
+      map.invalidateSize();
+      if (state.position) {
+        centerOnPosition();
+        updateUserMarker();
+      } else if (state.points.length > 0) {
+        // Kein Standort: ganz Schottland zeigen.
+        const bounds = L.latLngBounds(state.points.map((p) => [p.lat, p.lon]));
+        map.fitBounds(bounds.pad(0.15));
+      }
+    } catch (err) {
+      showMapError("Karte konnte nicht gestartet werden: " + err.message);
     }
   }, 80);
 }

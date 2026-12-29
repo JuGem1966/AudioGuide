@@ -127,6 +127,22 @@ h1 { font-size: 1.4rem; letter-spacing: 0.02em; }
   cursor: pointer;
 }
 
+.map-error {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1100;
+  max-width: 85%;
+  background: var(--bg-card);
+  border: 1px solid #a33;
+  border-radius: 12px;
+  padding: 0.9rem 1.1rem;
+  font-size: 0.95rem;
+  color: var(--text);
+  text-align: center;
+}
+
 .leaflet-tooltip.point-tooltip {
   background: var(--bg-card);
   color: var(--text);

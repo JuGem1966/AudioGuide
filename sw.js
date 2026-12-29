@@ -2,7 +2,7 @@
    Strategie: Network-first (online immer frisch), Cache als Offline-Fallback. */
 "use strict";
 
-const CACHE = "audioguide-v3";
+const CACHE = "audioguide-v4";
 
 const ASSETS = [
   "./",
