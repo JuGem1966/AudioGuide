@@ -36,9 +36,12 @@ wie die anderen Projekte auf GitHub Pages:
   egal wie weit weg – zeigt den Text und liest ihn direkt vor. Ein Tipp genuegt,
   ideal am Steuer. Ist der naechste KML-Punkt weiter als 10 km entfernt, startet
   stattdessen eine **Live-Recherche**: Der Standort wird ueber OpenStreetMap
-  (Nominatim) aufgeloest und die Einleitung des passenden Wikipedia-Artikels
-  geholt und vorgelesen (Quelle wird als „Live-Info" gekennzeichnet, benoetigt
-  Internet). Ergebnisse werden lokal gecacht. Klappt die Recherche nicht, wird
+  (Nominatim) aufgeloest und ein Text aus Wikipedia gebaut und vorgelesen
+  (Quelle wird als „Live-Info" gekennzeichnet, benoetigt Internet). Der Text
+  enthaelt die Artikel-Einleitung, einen „Sehenswürdigkeiten"-Abschnitt des
+  Artikels (falls vorhanden) und Tipps zu Artikeln im Umkreis von 10 km
+  (Burgen, Museen etc.). Ergebnisse werden lokal gecacht. Klappt die Recherche
+  nicht, wird
   der naechste gespeicherte KML-Ort als Alternative genannt.
 - Suche und Kategoriefilter (Sehenswuerdigkeiten, Brennereien, Natur, Essen & Trinken,
   Hotels, Praktisches) stehen zur Verfuegung.

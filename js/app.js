@@ -552,12 +552,14 @@ async function fetchHereInfo(lat, lon) {
   if (!place) return null;
   const country = addr.country || "";
 
-  // 2) Exakte Artikel zum Ortsnamen probieren (mit Abkuerzungs-Varianten
+  // 2) Hauptartikel finden: exakte Titel probieren (mit Abkuerzungs-Varianten
   //    wie „Sankt" -> „St."), sonst Volltextsuche.
   const candidates = [place];
   const abbr = place.replace(/\bSankt\s+/i, "St. ");
   if (abbr !== place) candidates.push(abbr);
-  for (const cand of candidates) {
+
+  let main = null;
+  outer: for (const cand of candidates) {
     for (const wiki of ["de.wikipedia.org", "en.wikipedia.org"]) {
       try {
         const sum = await fetch(
@@ -565,51 +567,136 @@ async function fetchHereInfo(lat, lon) {
           encodeURIComponent(cand)
         ).then((r) => (r.ok ? r.json() : null));
         if (sum && sum.extract && sum.type !== "disambiguation") {
-          return {
-            name: sum.title || cand,
-            text:
-              "Du befindest dich in der Naehe von " + (sum.title || cand) +
-              (country ? " (" + country + ")" : "") +
-              ". " + sum.extract,
-          };
+          main = { title: sum.title || cand, extract: sum.extract };
+          break outer;
         }
-      } catch (e) { /* weiter mit naechstem Kandidaten */ }
+      } catch (e) { /* naechster Kandidat */ }
     }
   }
 
-  const srchUrl =
-    "https://de.wikipedia.org/w/api.php?action=query&list=search&srlimit=3" +
-    "&format=json&origin=*&srsearch=" +
-    encodeURIComponent(place + " " + country);
-  const srch = await fetch(srchUrl).then((r) => r.json());
-  let hits = (srch.query && srch.query.search) || [];
-  // Treffer mit exakt passendem Titel bevorzugen.
-  hits = hits.slice().sort((a, b) => {
-    const aExact = candidates.some((c) => a.title.toLowerCase() === c.toLowerCase()) ? 0 : 1;
-    const bExact = candidates.some((c) => b.title.toLowerCase() === c.toLowerCase()) ? 0 : 1;
-    return aExact - bExact;
-  });
-  for (const hit of hits) {
-    const title = hit.title;
-    for (const wiki of ["de.wikipedia.org", "en.wikipedia.org"]) {
-      try {
-        const sum = await fetch(
-          "https://" + wiki + "/api/rest_v1/page/summary/" +
-          encodeURIComponent(title)
-        ).then((r) => (r.ok ? r.json() : null));
-        if (sum && sum.extract && sum.type !== "disambiguation") {
-          return {
-            name: title,
-            text:
-              "Du befindest dich in der Naehe von " + title +
-              (country ? " (" + country + ")" : "") +
-              ". " + sum.extract,
-          };
-        }
-      } catch (e) { /* naechster Versuch */ }
+  if (!main) {
+    const srchUrl =
+      "https://de.wikipedia.org/w/api.php?action=query&list=search&srlimit=3" +
+      "&format=json&origin=*&srsearch=" +
+      encodeURIComponent(place + " " + country);
+    const srch = await fetch(srchUrl).then((r) => r.json());
+    let hits = (srch.query && srch.query.search) || [];
+    hits = hits.slice().sort((a, b) => {
+      const aExact = candidates.some((c) => a.title.toLowerCase() === c.toLowerCase()) ? 0 : 1;
+      const bExact = candidates.some((c) => b.title.toLowerCase() === c.toLowerCase()) ? 0 : 1;
+      return aExact - bExact;
+    });
+    outer2: for (const hit of hits) {
+      for (const wiki of ["de.wikipedia.org", "en.wikipedia.org"]) {
+        try {
+          const sum = await fetch(
+            "https://" + wiki + "/api/rest_v1/page/summary/" +
+            encodeURIComponent(hit.title)
+          ).then((r) => (r.ok ? r.json() : null));
+          if (sum && sum.extract && sum.type !== "disambiguation") {
+            main = { title: hit.title, extract: sum.extract };
+            break outer2;
+          }
+        } catch (e) { /* naechster Versuch */ }
+      }
     }
   }
-  return null;
+  if (!main) return null;
+
+  // 3) Text aufbauen: Einleitung + Sehenswuerdigkeiten + Umgebungstipps.
+  let text =
+    "Du befindest dich in der Naehe von " + main.title +
+    (country ? " (" + country + ")" : "") +
+    ". " + main.extract.replace(/\[[^\]]*\]/g, "");
+
+  const sights = await fetchSightsSection(main.title);
+  if (sights) text += " Sehenswürdigkeiten: " + sights;
+
+  const nearby = await fetchNearbyTitles(lat, lon, main.title);
+  if (nearby) {
+    text += " In der Umgebung kannst du außerdem besuchen: " + nearby + ".";
+  }
+
+  return { name: main.title, text };
+}
+
+// Baut Wikitext in lesbare Floskeln um (Links, Vorlagen, Aufzaehlungen).
+function wikitextToPlain(wt) {
+  let s = wt;
+  // Abschnitts-Ueberschriften und Datei-/Bildverweise ganz entfernen.
+  s = s.replace(/^=+[^=\n]*=+\s*$/gm, " ");
+  s = s.replace(/\[\[(?:Datei|Bild|File|Image):[^\]]*\]\]/gi, " ");
+  s = s.replace(/<ref[\s\S]*?<\/ref>/gi, " ").replace(/<ref[^>]*\/>/gi, " ");
+  for (let i = 0; i < 5; i++) s = s.replace(/\{\{[^{}]*\}\}/g, " ");
+  s = s.replace(/\[\[([^|\]]*)\|([^\]]*)\]\]/g, "$2");
+  s = s.replace(/\[\[([^\]]*)\]\]/g, "$1");
+  s = s.replace(/\[\[[^\]]*\]\]/g, " ");
+  s = s.replace(/^[*#:;]+\s*/gm, " ");
+  s = s.replace(/'{2,}/g, "");
+  s = s.replace(/<[^>]+>/g, " ");
+  s = s.replace(/&nbsp;/g, " ").replace(/&amp;/g, "&");
+  s = s.replace(/[ \t]+/g, " ").replace(/\s*\n\s*/g, ". ");
+  s = s.replace(/\.{2,}/g, ".").trim();
+  s = s.replace(/^[.\s]+/, "");
+  if (s.length > 700) {
+    s = s.slice(0, 700);
+    const p = s.lastIndexOf(".");
+    if (p > 300) s = s.slice(0, p + 1);
+  }
+  return s;
+}
+
+// Sucht im Artikel einen Abschnitt wie „Sehenswürdigkeiten" und verliest ihn.
+async function fetchSightsSection(title) {
+  const base = "https://de.wikipedia.org/w/api.php?action=parse&format=json&origin=*&page=" +
+    encodeURIComponent(title);
+  try {
+    const parsed = await fetch(base + "&prop=sections").then((r) => r.json());
+    const sections = (parsed.parse && parsed.parse.sections) || [];
+    const hit = sections.find((sec) =>
+      /sehenswürdigkeit|tourismus|bauwerke|kultur/i.test(sec.line || "")
+    );
+    if (!hit) return null;
+    const sec = await fetch(base + "&prop=wikitext&section=" + hit.index).then((r) => r.json());
+    const wt = sec.parse && sec.parse.wikitext && sec.parse.wikitext["*"];
+    if (!wt) return null;
+    return wikitextToPlain(wt) || null;
+  } catch (e) {
+    return null;
+  }
+}
+
+// Artikel im Umkreis von 10 km mit Kurzbeschreibung (z. B. Burgen, Museen).
+async function fetchNearbyTitles(lat, lon, excludeTitle) {
+  try {
+    const url =
+      "https://de.wikipedia.org/w/api.php?action=query&list=geosearch&format=json&origin=*" +
+      "&gscoord=" + lat + "|" + lon + "&gsradius=10000&gslimit=10";
+    const data = await fetch(url).then((r) => r.json());
+    const items = ((data.query && data.query.geosearch) || [])
+      .filter((it) => it.title !== excludeTitle)
+      .slice(0, 8);
+    if (items.length === 0) return null;
+    const parts = await Promise.all(items.map(async (it) => {
+      try {
+        const sum = await fetch(
+          "https://de.wikipedia.org/api/rest_v1/page/summary/" +
+          encodeURIComponent(it.title)
+        ).then((r) => (r.ok ? r.json() : null));
+        const desc = (sum && sum.description) || "";
+        // Banale Treffer (Banken, Denkmaeler, Schulen, Firmen) ausblenden.
+        if (/bank|denkmal|gymnasium|unternehmen/i.test(desc) ||
+            /denkmal/i.test(it.title)) return null;
+        return desc ? it.title + " (" + desc + ")" : it.title;
+      } catch (e) {
+        return it.title;
+      }
+    }));
+    const cleaned = parts.filter(Boolean).slice(0, 5);
+    return cleaned.length > 0 ? cleaned.join(", ") : null;
+  } catch (e) {
+    return null;
+  }
 }
 
 async function liveInfoAt(lat, lon, nearest, sourceLabel) {
