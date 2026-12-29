@@ -56,6 +56,87 @@ h1 { font-size: 1.4rem; letter-spacing: 0.02em; }
   font-size: 0.85rem;
 }
 
+.btn-map-toggle {
+  margin-left: auto;
+  background: var(--accent);
+  border: none;
+  color: #1a1a1a;
+  border-radius: 999px;
+  padding: 0.35rem 1rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.map-view {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  z-index: 15;
+  background: var(--bg);
+}
+#map { width: 100%; height: 100%; }
+.leaflet-container { background: #0d2a1b; }
+
+.map-legend {
+  position: absolute;
+  bottom: calc(1rem + env(safe-area-inset-bottom));
+  left: 0.6rem;
+  z-index: 1000;
+  background: rgba(13, 42, 27, 0.92);
+  border: 1px solid #2c5c44;
+  border-radius: 12px;
+  padding: 0.5rem 0.8rem;
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+.map-legend .legend-item { display: flex; align-items: center; gap: 0.45rem; }
+.map-legend .legend-dot {
+  width: 10px; height: 10px; border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  flex-shrink: 0;
+}
+
+.btn-recenter {
+  position: absolute;
+  bottom: calc(1rem + env(safe-area-inset-bottom));
+  right: 0.6rem;
+  z-index: 1000;
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  border: 1px solid #2c5c44;
+  background: var(--bg-card);
+  color: var(--accent);
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+.btn-map-close {
+  position: absolute;
+  top: calc(0.6rem + env(safe-area-inset-top));
+  right: 0.6rem;
+  z-index: 1000;
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  border: 1px solid #2c5c44;
+  background: var(--bg-card);
+  color: var(--text);
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.leaflet-tooltip.point-tooltip {
+  background: var(--bg-card);
+  color: var(--text);
+  border: 1px solid #2c5c44;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  box-shadow: none;
+}
+.leaflet-tooltip.point-tooltip::before { display: none; }
+
 main { padding: 0.5rem 1rem; }
 
 h2 { font-size: 1.05rem; margin: 0.8rem 0 0.5rem; color: var(--accent); }

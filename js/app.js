@@ -100,6 +100,12 @@ const els = {
   autoBanner: document.getElementById("autoplay-banner"),
   autoText: document.getElementById("autoplay-text"),
   autoCancel: document.getElementById("autoplay-cancel"),
+  mapView: document.getElementById("map-view"),
+  mainView: document.getElementById("main-view"),
+  mapLegend: document.getElementById("map-legend"),
+  btnMapToggle: document.getElementById("btn-map-toggle"),
+  btnMapClose: document.getElementById("btn-map-close"),
+  btnRecenter: document.getElementById("btn-recenter"),
 };
 
 // ---------- Daten laden ----------
@@ -153,6 +159,8 @@ function initGeolocation() {
       );
       render();
       checkAutoTrigger();
+      updateUserMarker();
+      centerOnPosition();
     },
     (err) => {
       const msgs = {
@@ -325,6 +333,133 @@ function placeElement(p) {
   return el;
 }
 
+// ---------- Karte (Leaflet mit OpenStreetMap) ----------
+const CAT_COLORS = {
+  sight: "#d4a24c",
+  distillery: "#b5651d",
+  nature: "#7fc98f",
+  food: "#e08585",
+  hotel: "#7fa8c9",
+  practical: "#b8c4bb",
+};
+
+let map = null;
+let userMarker = null;
+let userAccuracyCircle = null;
+let mapFollow = true;
+
+function initMap() {
+  if (map) return;
+  map = L.map("map", { zoomControl: true });
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 19,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-Mitwirkende',
+  }).addTo(map);
+
+  state.points.forEach((p) => {
+    const m = L.circleMarker([p.lat, p.lon], {
+      radius: 8,
+      fillColor: CAT_COLORS[p.category] || "#ffffff",
+      color: "#ffffff",
+      weight: 1,
+      fillOpacity: 0.9,
+    });
+    m.bindTooltip(p.name, {
+      className: "point-tooltip",
+      direction: "top",
+      offset: [0, -6],
+    });
+    m.on("click", () =>
+      openDetail({
+        ...p,
+        dist: state.position ? distanceKm(state.position, p) : null,
+      })
+    );
+    m.addTo(map);
+  });
+
+  // Folgen deaktivieren, sobald der Nutzer die Karte verschiebt.
+  map.on("dragstart", () => {
+    mapFollow = false;
+    els.btnRecenter.classList.remove("hidden");
+  });
+}
+
+function buildLegend() {
+  els.mapLegend.innerHTML = Object.keys(CATEGORY_LABELS)
+    .map(
+      (c) =>
+        '<div class="legend-item"><span class="legend-dot" style="background:' +
+        CAT_COLORS[c] +
+        '"></span>' +
+        CATEGORY_LABELS[c] +
+        "</div>"
+    )
+    .join("");
+}
+
+function updateUserMarker() {
+  if (!map || !state.position) return;
+  const ll = [state.position.lat, state.position.lon];
+  if (!userMarker) {
+    userMarker = L.circleMarker(ll, {
+      radius: 9,
+      fillColor: "#4a90d9",
+      color: "#ffffff",
+      weight: 2,
+      fillOpacity: 1,
+    }).addTo(map);
+    userAccuracyCircle = L.circle(ll, {
+      radius: state.position.accuracy || 30,
+      color: "#4a90d9",
+      weight: 1,
+      opacity: 0.4,
+      fillOpacity: 0.08,
+    }).addTo(map);
+  } else {
+    userMarker.setLatLng(ll);
+    userAccuracyCircle.setLatLng(ll);
+    userAccuracyCircle.setRadius(state.position.accuracy || 30);
+  }
+}
+
+// Zentriert die Karte auf den aktuellen Standort (Follow-Modus).
+function centerOnPosition() {
+  if (!map || !state.position || !mapFollow) return;
+  const z = map.getZoom();
+  map.setView([state.position.lat, state.position.lon], z ? Math.max(z, 14) : 14);
+}
+
+function openMap() {
+  els.mapView.classList.remove("hidden");
+  els.mainView.classList.add("hidden");
+  if (!map) {
+    initMap();
+    buildLegend();
+  }
+  // Nach dem Einblenden Groesse neu berechnen (sonst graue Kachel).
+  setTimeout(() => {
+    if (!map) {
+      initMap();
+      buildLegend();
+    }
+    map.invalidateSize();
+    if (state.position) {
+      centerOnPosition();
+      updateUserMarker();
+    } else {
+      // Kein Standort: ganz Schottland zeigen.
+      const bounds = L.latLngBounds(state.points.map((p) => [p.lat, p.lon]));
+      map.fitBounds(bounds.pad(0.15));
+    }
+  }, 80);
+}
+
+function closeMap() {
+  els.mapView.classList.add("hidden");
+  els.mainView.classList.remove("hidden");
+}
+
 function render() {
   renderNearby();
   renderList();
@@ -486,6 +621,15 @@ els.autoRadius.addEventListener("change", () => {
   state.auto.radius = parseInt(els.autoRadius.value, 10);
   saveSettings();
   state.auto.snoozed = {};
+});
+
+els.btnMapToggle.addEventListener("click", openMap);
+els.btnMapClose.addEventListener("click", closeMap);
+els.btnRecenter.addEventListener("click", () => {
+  mapFollow = true;
+  els.btnRecenter.classList.add("hidden");
+  centerOnPosition();
+  updateUserMarker();
 });
 
 // Einstellungen beim Start laden

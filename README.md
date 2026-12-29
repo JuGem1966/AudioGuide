@@ -18,6 +18,7 @@ wie die anderen Projekte auf GitHub Pages:
    - `sw.js`
    - `css/`
    - `js/`
+   - `vendor/` (Leaflet, lokal eingebunden)
    - `data/` (points.json, texts.json)
    - `icons/`
 3. In den Repository-Einstellungen **Settings → Pages → Source: Deploy from a branch**
@@ -40,6 +41,13 @@ wie die anderen Projekte auf GitHub Pages:
 - **24h-Gedaechtnis**: Jeder Text wird pro Ort hoechstens einmal in 24 Stunden
   vorgelesen (manuell oder automatisch). Der Zeitpunkt wird lokal auf dem Geraet
   gespeichert.
+- **Karte**: Button "Karte" oeffnet eine Vollbildkarte (Open-Source: Leaflet mit
+  OpenStreetMap-Kacheln, lokal eingebunden). Alle 178 Orte als farbige Punkte
+  nach Kategorie (Legende unten links), eigener Standort als blauer Punkt mit
+  Genauigkeitskreis. Punkt antippen → Text anzeigen/vorlesen. Die Karte folgt
+  dem Standort automatisch; nach dem Verschieben der Karte erscheint der
+  Zentrier-Button (unten rechts). Ohne Internet bleibt die Karte dunkel – Liste
+  und Vorlesen funktionieren aber weiter offline.
 - Auf dem Homescreen speichern ("Zum Home-Bildschirm hinzufuegen") → eigene App,
   startet danach auch offline.
 
