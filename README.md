@@ -29,9 +29,17 @@ wie die anderen Projekte auf GitHub Pages:
 
 - Beim ersten Aufruf Standortfreigabe erteilen.
 - **In deiner Naehe** zeigt die fuenf naechsten Orte mit Entfernung.
-- Ort antippen → Detailansicht mit Text → **Vorlesen**.
+- Ort antippen → Detailansicht mit Text → **Vorlesen** (kompakter Button oben
+  mit Lautsprecher-Icon).
 - Suche und Kategoriefilter (Sehenswuerdigkeiten, Brennereien, Natur, Essen & Trinken,
   Hotels, Praktisches) stehen zur Verfuegung.
+- **Auto-Vorlesen** (oben, abschaltbar, Radius 100/250/500 m): Beim Annäheren an einen
+  noch nicht gehörten Ort erscheint ein Countdown-Banner mit Signalton
+  („Vorlesen in 5 s") – abbrechen mit einem Tipp auf **Abbrechen**, sonst oeffnet
+  sich der Text und wird automatisch vorgelesen. Gilt beim Autofahren.
+- **24h-Gedaechtnis**: Jeder Text wird pro Ort hoechstens einmal in 24 Stunden
+  vorgelesen (manuell oder automatisch). Der Zeitpunkt wird lokal auf dem Geraet
+  gespeichert.
 - Auf dem Homescreen speichern ("Zum Home-Bildschirm hinzufuegen") → eigene App,
   startet danach auch offline.
 

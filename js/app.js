@@ -25,7 +25,56 @@ const state = {
   filter: "all",
   search: "",
   speakingId: null,
+  auto: {
+    enabled: true,
+    radius: 250,       // Meter
+    counting: null,    // Ort-ID, fuer die gerade heruntergezaehlt wird
+    snoozed: {},       // Ort-ID -> true, bis der Radius wieder verlassen wurde
+  },
 };
+
+// ---------- Persistenz (Einstellungen + 24h-Gedaechtnis) ----------
+const LS_SETTINGS = "audioguide_settings";
+const LS_SPOKEN = "audioguide_last_spoken";
+const DAY_MS = 24 * 60 * 60 * 1000;
+
+function loadSettings() {
+  try {
+    const s = JSON.parse(localStorage.getItem(LS_SETTINGS) || "{}");
+    if (typeof s.enabled === "boolean") state.auto.enabled = s.enabled;
+    if ([100, 250, 500].includes(s.radius)) state.auto.radius = s.radius;
+  } catch (e) { /* Defaults behalten */ }
+}
+
+function saveSettings() {
+  localStorage.setItem(LS_SETTINGS, JSON.stringify({
+    enabled: state.auto.enabled,
+    radius: state.auto.radius,
+  }));
+}
+
+function getLastSpoken() {
+  try {
+    return JSON.parse(localStorage.getItem(LS_SPOKEN) || "{}");
+  } catch (e) {
+    return {};
+  }
+}
+
+function wasSpokenRecently(id) {
+  const ts = getLastSpoken()[id];
+  return !!ts && Date.now() - ts < DAY_MS;
+}
+
+function recordSpoken(id) {
+  const map = getLastSpoken();
+  map[id] = Date.now();
+  // Eintraege aelter als 7 Tage entfernen, damit der Speicher nicht waechst.
+  for (const k of Object.keys(map)) {
+    if (Date.now() - map[k] > 7 * DAY_MS) delete map[k];
+  }
+  localStorage.setItem(LS_SPOKEN, JSON.stringify(map));
+}
 
 const els = {
   gpsStatus: document.getElementById("gps-status"),
@@ -45,6 +94,12 @@ const els = {
   detailNote: document.getElementById("detail-note"),
   detailText: document.getElementById("detail-text"),
   btnSpeak: document.getElementById("btn-speak"),
+  btnSpeakLabel: document.getElementById("btn-speak-label"),
+  autoEnabled: document.getElementById("auto-enabled"),
+  autoRadius: document.getElementById("auto-radius"),
+  autoBanner: document.getElementById("autoplay-banner"),
+  autoText: document.getElementById("autoplay-text"),
+  autoCancel: document.getElementById("autoplay-cancel"),
 };
 
 // ---------- Daten laden ----------
@@ -77,6 +132,7 @@ function applyUrlParams() {
       if (q.get("speak")) speakCurrent();
     }
   }
+  checkAutoTrigger();
 }
 
 function initGeolocation() {
@@ -96,6 +152,7 @@ function initGeolocation() {
         "ok"
       );
       render();
+      checkAutoTrigger();
     },
     (err) => {
       const msgs = {
@@ -112,6 +169,81 @@ function initGeolocation() {
 function setGpsStatus(text, cls) {
   els.gpsStatus.textContent = text;
   els.gpsStatus.className = "gps-status " + (cls || "");
+}
+
+// ---------- Auto-Vorlesen (Annäherung -> Countdown -> Vorlesen) ----------
+let countdownTimer = null;
+
+function beep() {
+  try {
+    const Ctx = window.AudioContext || window.webkitAudioContext;
+    if (!Ctx) return;
+    const ctx = new Ctx();
+    const osc = ctx.createOscillator();
+    const gain = ctx.createGain();
+    osc.type = "sine";
+    osc.frequency.value = 880;
+    gain.gain.setValueAtTime(0.12, ctx.currentTime);
+    gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.18);
+    osc.connect(gain);
+    gain.connect(ctx.destination);
+    osc.start();
+    osc.stop(ctx.currentTime + 0.18);
+    osc.onended = () => ctx.close();
+  } catch (e) { /* Audio nicht verfuegbar */ }
+}
+
+function setCountdownText(name, seconds) {
+  els.autoText.textContent =
+    "In der Nähe: " + name + " – Vorlesen in " + seconds + " s";
+}
+
+function startAutoCountdown(p) {
+  state.auto.counting = p.id;
+  let remaining = 5;
+  els.autoBanner.classList.remove("hidden");
+  setCountdownText(p.name, remaining);
+  beep();
+  countdownTimer = setInterval(() => {
+    remaining -= 1;
+    if (remaining <= 0) {
+      stopCountdown();
+      openDetail({
+        ...p,
+        dist: state.position ? distanceKm(state.position, p) : null,
+      });
+      speakCurrent();
+      return;
+    }
+    setCountdownText(p.name, remaining);
+    beep();
+  }, 1000);
+}
+
+function stopCountdown() {
+  if (countdownTimer) clearInterval(countdownTimer);
+  countdownTimer = null;
+  state.auto.counting = null;
+  els.autoBanner.classList.add("hidden");
+}
+
+function checkAutoTrigger() {
+  if (!state.auto.enabled || !state.position) return;
+  if (state.speakingId || state.auto.counting) return;
+  const radiusKm = state.auto.radius / 1000;
+  const near = state.points
+    .map((p) => ({ p, d: distanceKm(state.position, p) }))
+    .filter((x) => x.d < radiusKm)
+    .sort((a, b) => a.d - b.d)[0];
+  if (!near) {
+    // Radius komplett verlassen: Snoozes zuruecksetzen.
+    state.auto.snoozed = {};
+    return;
+  }
+  const id = near.p.id;
+  if (state.auto.snoozed[id]) return;
+  if (wasSpokenRecently(id)) return;
+  startAutoCountdown(near.p);
 }
 
 // ---------- Distanz (Haversine) ----------
@@ -253,8 +385,10 @@ function speakCurrent() {
   if (germanVoice) utter.voice = germanVoice;
   utter.lang = "de-DE";
   utter.rate = 0.95;
+  let failed = false;
   utter.onend = () => stopSpeaking();
   utter.onerror = (e) => {
+    failed = true;
     stopSpeaking();
     if (e.error && e.error !== "canceled" && e.error !== "interrupted") {
       setGpsStatus("Sprachausgabe-Fehler: " + e.error, "err");
@@ -273,6 +407,7 @@ function speakCurrent() {
   updateSpeakButton();
   startProgress();
   speechSynthesis.speak(utter);
+  if (!failed) recordSpoken(id);
 }
 
 function currentDetailName() {
@@ -290,7 +425,7 @@ function stopSpeaking() {
 function updateSpeakButton() {
   const id = els.detailTitle.dataset.id;
   const speaking = state.speakingId === id;
-  els.btnSpeak.textContent = speaking ? "Stoppen" : "Vorlesen";
+  els.btnSpeakLabel.textContent = speaking ? "Stoppen" : "Vorlesen";
   els.btnSpeak.classList.toggle("speaking", speaking);
 }
 
@@ -335,6 +470,28 @@ els.detail.addEventListener("click", (e) => {
 });
 els.btnSpeak.addEventListener("click", speakCurrent);
 els.btnStop.addEventListener("click", stopSpeaking);
+
+els.autoCancel.addEventListener("click", () => {
+  if (state.auto.counting) state.auto.snoozed[state.auto.counting] = true;
+  stopCountdown();
+});
+
+els.autoEnabled.addEventListener("change", () => {
+  state.auto.enabled = els.autoEnabled.checked;
+  saveSettings();
+  if (!state.auto.enabled) stopCountdown();
+});
+
+els.autoRadius.addEventListener("change", () => {
+  state.auto.radius = parseInt(els.autoRadius.value, 10);
+  saveSettings();
+  state.auto.snoozed = {};
+});
+
+// Einstellungen beim Start laden
+loadSettings();
+els.autoEnabled.checked = state.auto.enabled;
+els.autoRadius.value = String(state.auto.radius);
 
 // ---------- Service Worker (Offline) ----------
 if ("serviceWorker" in navigator && location.protocol !== "file:") {
