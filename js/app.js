@@ -106,6 +106,7 @@ const els = {
   btnMapToggle: document.getElementById("btn-map-toggle"),
   btnMapClose: document.getElementById("btn-map-close"),
   btnRecenter: document.getElementById("btn-recenter"),
+  btnHere: document.getElementById("btn-here"),
 };
 
 // ---------- Daten laden ----------
@@ -484,6 +485,20 @@ function closeMap() {
   els.mainView.classList.remove("hidden");
 }
 
+// ---------- "Was ist hier?" – naechsten Ort finden und sofort vorlesen ----------
+function handleHereRequest() {
+  if (!state.position) {
+    setGpsStatus("Standort unbekannt – bitte kurz warten, bis der Standort aktiv ist.", "err");
+    return;
+  }
+  stopSpeaking();
+  stopCountdown();
+  const nearest = sortedByDistance()[0];
+  if (!nearest) return;
+  openDetail(nearest);
+  speakCurrent();
+}
+
 function render() {
   renderNearby();
   renderList();
@@ -649,6 +664,7 @@ els.autoRadius.addEventListener("change", () => {
 
 els.btnMapToggle.addEventListener("click", openMap);
 els.btnMapClose.addEventListener("click", closeMap);
+els.btnHere.addEventListener("click", handleHereRequest);
 els.btnRecenter.addEventListener("click", () => {
   mapFollow = true;
   els.btnRecenter.classList.add("hidden");

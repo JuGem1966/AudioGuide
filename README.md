@@ -32,6 +32,9 @@ wie die anderen Projekte auf GitHub Pages:
 - **In deiner Naehe** zeigt die fuenf naechsten Orte mit Entfernung.
 - Ort antippen → Detailansicht mit Text → **Vorlesen** (kompakter Button oben
   mit Lautsprecher-Icon).
+- **„Was ist hier?"** (grosser Button oben): Findet sofort den naechsten Ort –
+  egal wie weit weg – zeigt den Text und liest ihn direkt vor. Ein Tipp genuegt,
+  ideal am Steuer.
 - Suche und Kategoriefilter (Sehenswuerdigkeiten, Brennereien, Natur, Essen & Trinken,
   Hotels, Praktisches) stehen zur Verfuegung.
 - **Auto-Vorlesen** (oben, abschaltbar, Radius 100/250/500 m): Beim Annäheren an einen
